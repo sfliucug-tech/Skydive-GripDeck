@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gripdeck"
+version = "0.1.0"
+description = "Paired browser-control experiments for screen agents in MuJoCo"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+  "metaworld==3.1.2", "gymnasium-robotics==1.4.3", "gymnasium==1.2.3",
+  "mujoco==3.3.0", "numpy==2.2.6", "scipy==1.15.3", "pillow>=11,<13",
+  "imageio-ffmpeg==0.6.0", "setuptools>=77,<81"
+]
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.14,<0.15", "build>=1.2"]
+[project.scripts]
+gripdeck = "gripdeck.__main__:main"
+[tool.setuptools]
+packages = ["gripdeck", "gripdeck.web"]
+[tool.setuptools.package-data]
+"gripdeck.web" = ["*.js", "*.html", "*.css"]
+[tool.ruff]
+line-length = 100
+[tool.pytest.ini_options]
+testpaths = ["tests"]

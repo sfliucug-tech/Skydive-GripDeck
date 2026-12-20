@@ -1,0 +1,22 @@
+GripDeck 0.1.0
+Copyright 2026 GripDeck contributors
+
+Original GripDeck code is offered under the Apache License, Version 2.0.
+This is an independent project. No endorsement by OpenAI, Farama Foundation,
+or the authors of related research is implied.
+
+Design acknowledgement: Skydive-Humanoid by ShengqianChen (Apache-2.0)
+inspired the browser workflow, camera framing and sustained success check.
+https://github.com/ShengqianChen/Skydive-Humanoid
+The simulation panel and adapters were rewritten for benchmark environments.
+No Anchor 1 weights, G1 simulation assets or robot-control code are included.
+
+Meta-World (MIT) and Gymnasium-Robotics (MIT) are installed separately.
+https://github.com/Farama-Foundation/Metaworld
+https://github.com/Farama-Foundation/Gymnasium-Robotics
+Each upstream package retains its own assets, licenses and notices. Fetch
+models have additional credits in gymnasium_robotics/envs/assets/LICENSE.md.
+The demonstration shows locally rendered simulation runs. No third-party
+mesh or texture files are distributed in the source archive.
+MuJoCo is distributed under Apache-2.0. The external FFmpeg binary is
+provided separately by imageio-ffmpeg and subject to its own terms.

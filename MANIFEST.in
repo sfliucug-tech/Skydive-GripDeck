@@ -1,0 +1,4 @@
+include README.zh-CN.md CONTRIBUTING.md NOTICE LICENSE requirements-mac.lock
+recursive-include docs *.gif *.md *.txt
+recursive-include examples *.jsonl *.md
+recursive-include tests *.py
