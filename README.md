@@ -1,68 +1,56 @@
-<p align="center"><img src="docs/wordmark.svg" alt="GripDeck — paired controls for screen-based robot manipulation" width="100%"></p>
+<p align="center"><img src="docs/wordmark.svg" alt="GripDeck · A robot simulator for agents that use a browser" width="100%"></p>
 
-<p align="center"><b><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en">▶ Watch all 9 demos</a></b>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="#quick-start">Quick start</a>　·　<a href="docs/study.md">Study</a>　·　<a href="study/pairs.csv">Data</a>　·　<a href="CITATION.cff">Cite</a></p>
+**GripDeck is a browser-based robot simulator for testing AI agents.** Give an agent a goal like “move the block to the target.” It looks at the camera views, clicks the controls and checks what moved. If the block slips, you can replay the run, stop just before the drop and try a different move yourself.
 
-**Same robot. Same start. Both grippers lift the object. Only one delivers it.**
+If you build agents, you can see where a decision went wrong. If you design controls, you can test whether a different interface helps the same agent. **All 14 tasks run locally** without a physical robot. You can operate the panel yourself or start a browser agent separately. We used ChatGPT Skydive.
 
-On the left, Skydive uses direction buttons. The object slips before the gripper opens. On the right, Skydive can also point in the camera view. It delivers the object in six commands. How often does that advantage hold up?
+**[Watch 9 demos](https://sfliucug-tech.github.io/GripDeck/?lang=en)**　·　[Try it locally](#quick-start)　·　[Explore the data](docs/study.md)　·　[简体中文](README.zh-CN.md)
 
-<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer"><img src="docs/films/transfer.gif" width="840" alt="Sawyer replay of matched trials 158 and 144"></a><br><sub>Sawyer · Seed 1512 · Slowed simulation replay　 ·　<a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer">Watch in HD</a>　 ·　<a href="study/runs/C/46-pick-place-v3-step-f67e93.jsonl">#158 Step</a>　 ·　<a href="study/runs/C/32-pick-place-v3-point-409be4.jsonl">#144 Point</a></sub></p>
+## Why test the controls?
 
-**GripDeck** is an open-source testbed for measuring how control interfaces affect screen agents. ChatGPT Skydive chose the actions in our study using the visible browser controls. No robot-specific model was trained for these trials. We started from [Shengqian Chen’s Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid), extended the G1 simulator, and built a separate matched evaluation for Sawyer and Fetch.
+We started by trying to pick up a can with a simulated G1 in [Shengqian Chen’s Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid). We thought smaller movements would help the agent line up its hand. We added 1, 2 and 5 mm increments. Across [30 trials](g1/bench30/summary.json), **Skydive never used any of them**.
 
-## What GripDeck adds
+That led to a different question. If the agent can see where it wants the gripper to go, why make it translate that location into a sequence of button presses? We tested two interfaces on Sawyer and Fetch, matching the robot, starting state, views and action budget within each pair.
 
-| Research question | What you can do |
+| Step · left | Point · right |
 |---|---|
-| **Did the interface matter?** | [Match the initial state](study/pairs.csv) across Step and Point. Each pair gets the same robot, cameras, seed and motion budget. Order is counterbalanced. |
-| **Which decision changed the outcome?** | [Fork a replay](examples/README.md) at a chosen command. Resume with another operator or input mode, with the remaining simulator steps intact. |
-| **Did the grasp hold?** | [Check what happened after success](study/retention.csv). Separate the environment’s success bit from continuous success, bilateral finger contact and offline persistence. |
+| Choose a distance, then move along one axis at a time. | Keep those buttons and add a click in the top or front view to move along two axes at once. |
 
-## Watch the decisions
+<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer"><img src="docs/films/transfer.gif" width="840" alt="Two Sawyer runs from the same starting state. Step loses the object during transfer. Point delivers it."></a><br><sub>Same Sawyer arm, same block, same target · Seed 1512 · Slowed simulation replay · <a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer">Watch in HD</a></sub></p>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#hinge"><img width="100%" src="docs/films/hinge.gif" alt="Following a hinge"><br><b>▶ Following a hinge</b></a><br><sub>The same handle, two different paths.</sub></td>
-<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#fork"><img width="100%" src="docs/films/fork.gif" alt="Replay from command 7"><br><b>▶ Replay from command 7</b></a><br><sub>Two continuations of one pilot state.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#button"><img width="100%" src="docs/films/button.gif" alt="Touch versus hold"><br><b>▶ Touch versus hold</b></a><br><sub>Both touch the button. Only one sustains it.</sub></td>
-<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#g1"><img width="100%" src="g1/recovery.gif" alt="G1 recovers on attempt three"><br><b>▶ G1 recovers on attempt three</b></a><br><sub>A separate multi-view simulation.</sub></td>
-</tr>
-</table>
+Watch the hand after it lifts the object. In [Step #158](study/runs/C/46-pick-place-v3-step-f67e93.jsonl), it falls during the seventh command. The gripper opens on the eighth. In [Point #144](study/runs/C/32-pick-place-v3-point-409be4.jsonl), the agent delivers it in six commands.
 
-[Push a block](https://sfliucug-tech.github.io/GripDeck/?lang=en#push)　 ·　[Open a drawer](https://sfliucug-tech.github.io/GripDeck/?lang=en#drawer)　 ·　[Inspect a lift](https://sfliucug-tech.github.io/GripDeck/?lang=en#lift)　 ·　[Catch a sliding puck](https://sfliucug-tech.github.io/GripDeck/?lang=en#slide)
+## Three ways to use GripDeck
 
-The nine clips are selected examples. The paired films are rendered from recorded simulation actions, with slower playback and a final-frame hold. The decision fork and G1 demo are outside the 280-episode study. [How the films were made](docs/films/README.md).
+- **Design a better control panel.** Run both interfaces from a [matched starting state](study/pairs.csv). Compare how many commands the agent uses and whether it finishes the task.
+- **Debug a decision.** Restore the moment before command seven and try another move. GripDeck checks the replay against the original simulator state and preserves the remaining simulation time. [Try the branch below](#quick-start).
+- **Check whether success lasts.** A puck can enter the target and slide straight through it. Inspect [the success signal over time](study/retention.csv) alongside the video, then choose a criterion that fits your task.
 
-## What changed when the agent could point?
+## Did pointing help across tasks?
 
-**280 episodes · 14 tasks · 140 matched pairs.** We used 112 episodes for baseline and development, then froze the panel for 168 episodes on new seeds. Across all 40 transport trials, 39 reached the task goal and 39 met the geometric lift test. The two checks differed in [two revealing cases](docs/study.md#what-the-success-flag-missed).
+**The agent used fewer commands. The evidence for more successful attempts was inconclusive.** We ran 280 episodes across Sawyer and Fetch, using 112 for development and reserving 168 for evaluation after the interface was fixed.
 
-Across **84 held-out pairs**, access to point-and-move reduced the average number of motion commands by **1.30**. The difference in sustained success was less certain. Sliding a puck remained difficult even when the agent could point directly at the workspace.
+| Held-out comparison · 84 matched pairs | Step | Point available |
+|---|---:|---:|
+| Mean motion commands per episode | 8.98 | **7.68** |
+| Success held for at least 0.10 seconds | 70/84 (83.3%) | 74/84 (88.1%) |
 
-| Frozen evaluation | Step | Point available | Point − Step |
-|---|---:|---:|---:|
-| Sustained success | 70/84 · 83.3% | 74/84 · 88.1% | +4.76 pp |
-| Motion commands per episode | 8.98 | 7.68 | −1.30 |
-| Passed only in this condition | 3 | 7 | 10 discordant pairs |
-
-The 95% hierarchical bootstrap interval for the success difference spans **−3.57 to +14.29 percentage points**. The two-sided exact McNemar test gives *p* = 0.344. The interval for mean command count spans −2.39 to −0.25. One operator completed these trials under a custom protocol. The results do not establish a general advantage or an official benchmark ranking.
+Point used **1.30 fewer motion commands** on average. That measures actions sent to the simulator, not time spent thinking or selecting controls. Seven pairs passed only with Point, three only with Step. One screen agent ran the study, so results may differ for other agents.
 
 <details>
-<summary><b>Explore all 14 tasks, from sliding a puck to opening a hinged door</b></summary>
+<summary>See the task breakdown, uncertainty and failure cases</summary>
 
-![Held-out paired task results](study/paired.svg)
+![Sustained success across 14 tasks](study/paired.svg)
 
-[Per-task counts](study/by_task.csv) · [Per-episode audit](study/metrics.csv) · [中文研究报告](study/主报告.md)
+The 95% hierarchical bootstrap interval for Point minus Step was −2.39 to −0.25 commands and −3.57 to +14.29 percentage points for success (exact two-sided McNemar p = 0.344). The two hardest held-out tasks were sliding the puck (1/12) and opening a hinged door (6/12).
+
+[Study design and limits](docs/study.md) · [Per-task results](study/by_task.csv) · [All 280 traces](study/runs/) · [Replay checks](study/replay.txt)
 
 </details>
 
 ## Quick start
 
-The current sandbox previews the requested displacement on hover. A dashed line ends at the capped command position. The live readout reports the measured displacement after the move. The original study panels remain [frozen](ui/) and do not include this preview.
-
-Use Python 3.12 with an OpenGL display. Tested on Apple Silicon. On Linux, a virtual display with Mesa and Xvfb is an option.
+Use Python 3.12 and an OpenGL display. We tested on Apple Silicon. The following commands open the scene shown above.
 
 ```bash
 git clone https://github.com/sfliucug-tech/GripDeck.git
@@ -70,54 +58,38 @@ cd GripDeck
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install .
-python -m gripdeck --open
+python -m gripdeck --task pick-place-v3 --seed 1512 --mode point --open
 ```
 
-Choose a task, seed and mode at [the local console](http://127.0.0.1:18771/). The cyan cross marks the gripper. The amber ring projects the desired goal where applicable. Both modes share these cues. Point converts a click into a relative translation capped at 120 mm. There is no object snapping, task-specific trajectory or model endpoint in the control panel.
+On the [local panel](http://127.0.0.1:18771/), the cyan cross marks the gripper and the amber ring marks the goal. Hover over a view to preview a move, then click to send it. **You choose where to move.** The simulator caps each request at 120 mm and never snaps to the object. The hover preview was added after the study.
 
-A human can use the same controls. For a screen agent, start it separately and give it a goal. The [study prompt](study/prompt.txt) records the original instructions. Changing the CLI actor label only changes metadata.
-
-## Three ways to investigate a failure
-
-**1. Compare two interfaces.** This generates a fresh study. Each task appears in both modes and the initial mode alternates between tasks.
+**Want to take over just before the drop?** Stop the server with Ctrl+C, then run the following command. The arm resumes after the first six recorded commands. You decide what happens next.
 
 ```bash
-python -m gripdeck --pair FetchReach-v4 drawer-open-v3 --seed 71 --out trial --open
-# When the final episode ends, exit the server with Ctrl+C.
-python -m gripdeck.report trial
+python -m gripdeck --fork study/runs/C/46-pick-place-v3-step-f67e93.jsonl --at 6 --mode point --open
 ```
 
-Open `trial/index.html` to compare clips, commands and native actions. Use a fresh output directory per replicate.
+[Run your own comparison](docs/first-experiment.md) · [Reproduce the study](docs/study.md#reproduction) · [Original Skydive prompt](study/prompt.txt)
 
-**2. Replay the recorded actions.** Each trace records native control vectors, success flags and state digests. Replay requires the simulator dependencies and no model access.
+## More experiments to watch
 
-```bash
-python -m gripdeck --verify study/runs/*/*.jsonl
-```
+<table>
+<tr>
+<td width="50%"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#hinge"><img width="100%" src="docs/films/hinge.gif" alt="Door-opening comparison"><br><b>Can the gripper follow a moving handle?</b></a></td>
+<td width="50%"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#fork"><img width="100%" src="docs/films/fork.gif" alt="Two continuations of a push"><br><b>Can a second attempt recover from the same state?</b></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#button"><img width="100%" src="docs/films/button.gif" alt="A transient press and a sustained press"><br><b>Did the button stay down?</b></a></td>
+<td width="50%"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#g1"><img width="100%" src="g1/recovery.gif" alt="G1 grasps a can after two misses"><br><b>How did G1 recover after two misses?</b></a></td>
+</tr>
+</table>
 
-**3. Branch at a decision.** In this [pilot trace](examples/pairs/11-FetchPush-v4-point-8e4bf4.jsonl), a block entered its target too late to verify persistence. Restore the simulator after command seven and try a different continuation.
+[All 9 demos](https://sfliucug-tech.github.io/GripDeck/?lang=en) · [How the clips were made](docs/films/README.md) · [Download the video archive](https://github.com/sfliucug-tech/GripDeck/releases/download/v0.2.0/GripDeck-Media.zip)
 
-```bash
-python -m gripdeck --fork examples/pairs/11-FetchPush-v4-point-8e4bf4.jsonl --at 7 --mode step --open
-```
+## Origins and scope
 
-The branch retains the 24 native steps already spent. A [recorded continuation](examples/branch/01-FetchPush-v4-step-d608be.jsonl) reached sustained success at step 43 of 50. That branch is excluded from the main results.
+The [G1 track](g1/README.md) extends **[Skydive-Humanoid by Shengqian Chen](https://github.com/ShengqianChen/Skydive-Humanoid)**. Its 30 historical multi-view trials and the [earlier pilot](docs/results.md) are separate from the 280-episode study. The later head-camera-only G1 variant has no autonomous score.
 
-## Evidence map
+We built the Sawyer and Fetch evaluation using [Meta-World](https://github.com/Farama-Foundation/Metaworld), [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics) and [MuJoCo](https://github.com/google-deepmind/mujoco). GripDeck is simulation-only. It includes no hardware drivers or G1 policy weights. The upstream weights have separate noncommercial terms.
 
-| Track | Included | Interpretation |
-|---|---|---|
-| [Main study](docs/study.md) | 14 tasks × 10 seeds × 2 interface conditions. All 280 traces and [analysis code](analysis280.py). | 56 baseline, 56 development and 168 held-out episodes. All 280 traces replayed successfully on the tested stack. |
-| [Unitree G1](g1/README.md) | 30 historical can-lift trials and a separate head-RGB implementation. | 25/30 with auxiliary simulation cameras, including 7/10 at new positions. Head-only autonomous performance is unmeasured. |
-| [Pilot](docs/results.md) | 28 episodes and one decision fork. | Used to develop the measurement tools. Excluded from the 280. |
-| [Contact monitor](candidate.py) | Experimental UI for detecting interruptions in bilateral finger loading. | Offline checks only. Excluded from frozen evaluation. |
-
-[Download the 312-video archive](https://github.com/sfliucug-tech/GripDeck/releases/download/v0.2.0/GripDeck-Media.zip) · [Reproduce the results](docs/study.md#reproduction) · [Contribute](CONTRIBUTING.md)
-
-## Credit and license
-
-Our starting point was **[Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)** by **Shengqian Chen**. The optional G1 track adapts the simulation controller, original tests and video recorder at [revision d44abb3](https://github.com/ShengqianChen/Skydive-Humanoid/tree/d44abb3de723d0de91893a589eece384d15d820a). We thank the author for making this workflow available. Please cite the upstream project when using the G1 track.
-
-GripDeck uses [Meta-World](https://github.com/Farama-Foundation/Metaworld), [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics) and [MuJoCo](https://github.com/google-deepmind/mujoco). Related work includes [VIA](https://arxiv.org/abs/2607.11119). Our focus is matched interface comparison, action-level replay and decision forks.
-
-Source code is provided under [Apache-2.0](LICENSE). [Third-party notices](NOTICE) apply. No G1 policy weights, third-party meshes or hardware drivers are included. [Anchor 1](https://github.com/ArchonRobotics/anchor) has separate noncommercial terms for its released weights. This is an independent simulation study.
+[Upstream credit and BibTeX](docs/related-work.md) · [Cite GripDeck](CITATION.cff) · [Contribute](CONTRIBUTING.md) · [Apache-2.0](LICENSE) · [Third-party notices](NOTICE)

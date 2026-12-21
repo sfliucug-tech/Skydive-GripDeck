@@ -9,7 +9,7 @@
 <g transform="translate(42,59)" fill="none" stroke="#66e6c8" stroke-width="7" stroke-linejoin="round">
 <path d="M39 0v25M17 68 4 37l21-13h29l20 13-12 31"/><rect x="27" y="55" width="24" height="24" rx="3" stroke="#fff" stroke-width="6"/></g>
 <text x="145" y="127" fill="#fff" font-size="88" font-weight="700" letter-spacing="-5">Grip<tspan fill="#65e3c6">Deck</tspan></text>
-<text x="46" y="179" fill="#dfebf5" font-size="22">Paired controls for screen-based robot manipulation</text>
+<text x="46" y="179" fill="#dfebf5" font-size="22">Test how AI agents control a robot through a browser</text>
 <g stroke-width="4" fill="none" stroke-linejoin="round">
 <path d="M680 115H753V65H831V42H988" stroke="#9dbaff"/>
 <path d="M680 115L810 172 988 116" stroke="#62e7c7"/>
