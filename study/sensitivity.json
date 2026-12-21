@@ -1,0 +1,303 @@
+{
+  "A": {
+    "initial": [],
+    "corrected": [
+      46,
+      56
+    ],
+    "corrected_pairs": {
+      "n": 28,
+      "both": 23,
+      "only_step": 0,
+      "only_point": 0,
+      "neither": 5,
+      "delta": 0,
+      "commands_delta": -1.5714285714285714,
+      "second_minus_first": 0,
+      "no_point_use": 0
+    },
+    "order": {
+      "point": 14,
+      "step": 14
+    },
+    "retention": {
+      "retained": 41,
+      "lost": 5
+    },
+    "transitions": {
+      "door-open-v3": 4,
+      "FetchSlide-v4": 4,
+      "button-press-topdown-v3": 2
+    },
+    "force": {
+      "force_positive": 8,
+      "force_gt_0p1": 8,
+      "force_gt_1": 8,
+      "lifted": 8
+    },
+    "force_disagree": [],
+    "first": 8,
+    "retry": 0,
+    "motion": {
+      "n_motion20": 435,
+      "low_travel": 52,
+      "same_dir_next": 15
+    },
+    "both_cmd_diff": -1.9565217391304348,
+    "step_commands": 268,
+    "point_commands": 224,
+    "point_used": 28,
+    "by_robot": {
+      "sawyer": {
+        "step": {
+          "steps": 3271,
+          "stable": 17
+        },
+        "point": {
+          "steps": 2746,
+          "stable": 17
+        }
+      },
+      "fetch": {
+        "step": {
+          "steps": 253,
+          "stable": 6
+        },
+        "point": {
+          "steps": 226,
+          "stable": 6
+        }
+      }
+    }
+  },
+  "B": {
+    "initial": [
+      88,
+      102
+    ],
+    "corrected": [
+      49,
+      54
+    ],
+    "corrected_pairs": {
+      "n": 27,
+      "both": 24,
+      "only_step": 1,
+      "only_point": 0,
+      "neither": 2,
+      "delta": -0.037037037037037035,
+      "commands_delta": -1.4074074074074074,
+      "second_minus_first": 0.037037037037037035,
+      "no_point_use": 0
+    },
+    "order": {
+      "step": 14,
+      "point": 14
+    },
+    "retention": {
+      "retained": 43,
+      "lost": 8
+    },
+    "transitions": {
+      "FetchSlide-v4": 4,
+      "door-open-v3": 1
+    },
+    "force": {
+      "force_positive": 8,
+      "force_gt_0p1": 8,
+      "force_gt_1": 8,
+      "lifted": 8
+    },
+    "force_disagree": [],
+    "first": 7,
+    "retry": 1,
+    "motion": {
+      "n_motion20": 410,
+      "low_travel": 50,
+      "same_dir_next": 15
+    },
+    "both_cmd_diff": -1.76,
+    "step_commands": 250,
+    "point_commands": 212,
+    "point_used": 28,
+    "by_robot": {
+      "sawyer": {
+        "step": {
+          "steps": 3035,
+          "stable": 20
+        },
+        "point": {
+          "steps": 2602,
+          "stable": 19
+        }
+      },
+      "fetch": {
+        "step": {
+          "steps": 204,
+          "stable": 6
+        },
+        "point": {
+          "steps": 195,
+          "stable": 6
+        }
+      }
+    }
+  },
+  "C": {
+    "initial": [],
+    "corrected": [
+      144,
+      168
+    ],
+    "corrected_pairs": {
+      "n": 84,
+      "both": 67,
+      "only_step": 3,
+      "only_point": 7,
+      "neither": 7,
+      "delta": 0.047619047619047616,
+      "commands_delta": -1.2976190476190477,
+      "second_minus_first": -0.07142857142857142,
+      "no_point_use": 0
+    },
+    "order": {
+      "point": 42,
+      "step": 42
+    },
+    "retention": {
+      "retained": 124,
+      "lost": 17,
+      "censored": 3
+    },
+    "transitions": {
+      "FetchSlide-v4": 11,
+      "door-open-v3": 6,
+      "button-press-topdown-v3": 1,
+      "pick-place-v3": 1,
+      "FetchPush-v4": 4,
+      "push-v3": 1
+    },
+    "force": {
+      "force_positive": 24,
+      "force_gt_0p1": 24,
+      "force_gt_1": 24,
+      "lifted": 23
+    },
+    "force_disagree": [
+      "138"
+    ],
+    "first": 23,
+    "retry": 0,
+    "motion": {
+      "n_motion20": 1243,
+      "low_travel": 103,
+      "same_dir_next": 28
+    },
+    "both_cmd_diff": -1.1044776119402986,
+    "step_commands": 754,
+    "point_commands": 645,
+    "point_used": 84,
+    "by_robot": {
+      "sawyer": {
+        "step": {
+          "steps": 8733,
+          "stable": 53
+        },
+        "point": {
+          "steps": 7723,
+          "stable": 58
+        }
+      },
+      "fetch": {
+        "step": {
+          "steps": 745,
+          "stable": 17
+        },
+        "point": {
+          "steps": 700,
+          "stable": 16
+        }
+      }
+    }
+  },
+  "all": {
+    "initial": [
+      88,
+      102
+    ],
+    "corrected": [
+      239,
+      278
+    ],
+    "corrected_pairs": {
+      "n": 139,
+      "both": 114,
+      "only_step": 4,
+      "only_point": 7,
+      "neither": 14,
+      "delta": 0.02158273381294964,
+      "commands_delta": -1.3741007194244603,
+      "second_minus_first": -0.03597122302158273,
+      "no_point_use": 0
+    },
+    "order": {
+      "point": 70,
+      "step": 70
+    },
+    "retention": {
+      "retained": 208,
+      "lost": 30,
+      "censored": 3
+    },
+    "transitions": {
+      "door-open-v3": 11,
+      "FetchSlide-v4": 19,
+      "button-press-topdown-v3": 3,
+      "pick-place-v3": 1,
+      "FetchPush-v4": 4,
+      "push-v3": 1
+    },
+    "force": {
+      "force_positive": 40,
+      "force_gt_0p1": 40,
+      "force_gt_1": 40,
+      "lifted": 39
+    },
+    "force_disagree": [
+      "138"
+    ],
+    "first": 38,
+    "retry": 1,
+    "motion": {
+      "n_motion20": 2088,
+      "low_travel": 205,
+      "same_dir_next": 58
+    },
+    "both_cmd_diff": -1.4173913043478261,
+    "step_commands": 1272,
+    "point_commands": 1081,
+    "point_used": 140,
+    "by_robot": {
+      "sawyer": {
+        "step": {
+          "steps": 15039,
+          "stable": 90
+        },
+        "point": {
+          "steps": 13071,
+          "stable": 94
+        }
+      },
+      "fetch": {
+        "step": {
+          "steps": 1202,
+          "stable": 29
+        },
+        "point": {
+          "steps": 1121,
+          "stable": 28
+        }
+      }
+    }
+  }
+}

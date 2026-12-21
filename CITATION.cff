@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite GripDeck and the upstream Skydive-Humanoid project for work using the G1 track."
+title: "GripDeck: Paired Control Interfaces for Screen-Based Robot Manipulation"
+type: software
+version: 0.2.0
+authors:
+  - name: "GripDeck contributors"
+license: Apache-2.0
+references:
+  - type: software
+    title: "Skydive-Humanoid"
+    authors:
+      - family-names: Chen
+        given-names: Shengqian
+    repository-code: "https://github.com/ShengqianChen/Skydive-Humanoid"
+    commit: "d44abb3de723d0de91893a589eece384d15d820a"
+repository-code: "https://github.com/sfliucug-tech/GripDeck"

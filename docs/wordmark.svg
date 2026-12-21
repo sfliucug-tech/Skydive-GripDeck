@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="218" viewBox="0 0 1100 218" role="img" aria-label="GripDeck. Two ways to manipulate the same scene.">
+<defs>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#35506b"/></pattern>
+<linearGradient id="night"><stop stop-color="#0c2037"/><stop offset="1" stop-color="#153651"/></linearGradient>
+</defs>
+<rect width="1100" height="218" rx="22" fill="url(#night)"/>
+<path fill="url(#dot)" d="M606 2h468q24 0 24 24v166q0 24-24 24H606z"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<g transform="translate(42,59)" fill="none" stroke="#66e6c8" stroke-width="7" stroke-linejoin="round">
+<path d="M39 0v25M17 68 4 37l21-13h29l20 13-12 31"/><rect x="27" y="55" width="24" height="24" rx="3" stroke="#fff" stroke-width="6"/></g>
+<text x="145" y="127" fill="#fff" font-size="88" font-weight="700" letter-spacing="-5">Grip<tspan fill="#65e3c6">Deck</tspan></text>
+<text x="46" y="179" fill="#dfebf5" font-size="22">Paired controls for screen-based robot manipulation</text>
+<g stroke-width="4" fill="none" stroke-linejoin="round">
+<path d="M680 115H753V65H831V42H988" stroke="#9dbaff"/>
+<path d="M680 115L810 172 988 116" stroke="#62e7c7"/>
+<circle cx="680" cy="115" r="13" stroke="#fff" fill="#112c43"/>
+<path d="M680 92v46M657 115h46" stroke="#fff" stroke-width="2"/>
+<circle cx="753" cy="65" r="5" fill="#9dbaff"/><circle cx="831" cy="42" r="5" fill="#9dbaff"/>
+<circle cx="810" cy="172" r="5" fill="#62e7c7"/>
+<rect x="976" y="30" width="24" height="24" rx="4" fill="#122e44" stroke="#9dbaff"/>
+<circle cx="988" cy="116" r="13" fill="#112c43" stroke="#62e7c7"/><circle cx="988" cy="116" r="4" fill="#62e7c7"/>
+</g>
+<g font-family="monospace" font-size="16" font-weight="600" letter-spacing="1.3">
+<text x="1013" y="48" fill="#c4d4ff">STEP</text><text x="1013" y="122" fill="#62e7c7">POINT</text>
+</g></g></svg>

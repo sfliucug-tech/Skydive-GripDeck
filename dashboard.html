@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">@@UPDATE@@
+<title>GripDeck · 280 轮配对研究</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f8;color:#193047;font:14px/1.55 -apple-system,"PingFang SC",sans-serif;margin:0}main{width:min(1260px,96%);margin:26px auto}h1,h2,h3,p{margin:0}h1{font-size:29px;letter-spacing:-.5px}h2{font-size:17px}small,.sub{color:#566a80;font-size:12px}.mono{font:600 12px Menlo,monospace;color:#2760a4;letter-spacing:1px}header,.bar,aside,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}a{color:#245eb2;text-decoration:none}a:hover{text-decoration:underline}.stats,.grid{display:grid;gap:12px;margin:16px 0}.stats{grid-template-columns:repeat(5,1fr)}section,article{border:1px solid #dce4ee;border-radius:12px;background:white;padding:16px}section{color:#51677d;font-size:13px}section b{display:block;font-size:25px;color:#172e49}section:first-child{background:#183857;color:#a8dbff}section:first-child b{color:white}.grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}th,td{padding:6px;border-bottom:1px solid #e7ecf3}th{color:#536b82}button{font:inherit;cursor:pointer;border:0}td button{border-radius:4px;min-width:23px;color:#6b7b8e;background:#f0f3f7;padding:4px;margin:0 1px}td button:hover,.sel{outline:2px solid #245dd3}.ok{background:#d1f3e6;color:#006644}.mid{background:#fff0cd;color:#915000}.bad{background:#fae0de;color:#a2352c}.done{border-radius:6px;padding:4px 9px}.scroll{overflow:auto}video{width:100%;aspect-ratio:10/7;background:#192b42;border-radius:9px;display:block;margin:12px 0}.bar{margin-bottom:10px}#detail{font-size:15px;font-weight:550}#notes{padding:12px 0}.label{font-size:12px;border-radius:6px;padding:4px 9px}.keys{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.split{border-right:2px solid #a6b9ce}#line{background:#dde5ee;height:6px;margin-top:14px;border-radius:6px;overflow:hidden}#line span{display:block;height:100%;background:#1666ad}footer{padding:14px 2px;font-size:13px}.stats,.grid{font-variant-numeric:tabular-nums}@media(max-width:985px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}td{padding:4px}}@media(max-width:530px){section,article{padding:10px}.stats{gap:6px}h1{font-size:22px}section b{font-size:18px}}
+</style></head><body><main>
+<header><div><div class="mono">GRIPDECK　/　SKYDIVE　·　SIMULATION</div><h1>280 轮界面对照实验</h1></div><div><div id="status"></div><small>最后核验　@@TIME@@</small></div></header>
+<div id="line"><span></span></div><div class="stats" id="metrics"></div>
+<article><div class="bar"><h2>分阶段结果</h2><div class="keys"><a href="主报告.md">研究报告</a>　<a href="六组配对录像.mp4">配对录像</a>　<a href="force.csv">受力复核</a>　<a href="protocol.md">方案</a>　<a href="manifest.json">实验顺序</a>　<a href="metrics.csv">逐轮数据 ↗</a></div></div><div class="scroll"><table><thead><tr><th>阶段</th><th>回合</th><th>STEP 达标</th><th>POINT 达标</th><th>搬放达标</th><th>几何抓起</th><th>平均指令</th></tr></thead><tbody id="stages"></tbody></table></div></article>
+<div class="grid"><article><div class="bar"><h2>按任务与种子查看</h2><div class="keys"><span class="label ok">连续达标</span><span class="label mid">短暂达标</span><span class="label bad">未达标</span><small>灰色待核验</small></div></div>
+<div class="scroll"><table id="map"></table></div><p class="sub">每格 S 为按键，P 为按键加点选。列 1–2 是基线，3–4 是开发，5–10 是冻结验收。点击 S 或 P 查看对应录像。</p></article>
+<article id="viewer"><div class="bar"><h2 id="title"></h2><span id="flag"></span></div><video id="player" muted controls playsinline preload="metadata"></video><p id="detail"></p><div id="notes"></div><aside><a id="trace">原始轨迹 ↗</a><a id="raw">录像 ↗</a><button id="switch" class="done">查看配对轮</button></aside></article></div>
+<article><h2>判据与边界</h2><p>持续达标要求一次指令结束时环境原生成功信号连续成立至少 0.10 秒。几何抓起只对两个搬放任务核验，要求双指与目标接触距离均不大于零且物体相对初始高度升高至少 30 mm，持续至少 0.10 秒。两项可独立成立。所有分母只含完成且重放匹配的轮次。</p>
+<p class="sub">同一任务同一组使用相同初态。观察含辅助相机和空间目标投影。操作者有跨轮经验。录像按仿真抽帧播放，不包含思考和等待。这是自定义屏幕操控实验，不能当作官方 benchmark 总分。</p></article>
+<footer><a href="prompt.txt">统一任务指令</a><a href="physical-criterion.md">几何抓起定义</a><span>Meta-World Sawyer　/　Gymnasium-Robotics Fetch</span></footer></main>
+<script>
+const rows=@@ROWS@@,plan=@@PLAN@@,$=id=>document.getElementById(id),pct=(r,k='stable')=>{let n=r.filter(x=>x[k]).length;return r.length?n+'/'+r.length+' · '+(100*n/r.length).toFixed(1)+'%':'—'},hand=r=>r.filter(x=>x.lifted!==null),rate=(r,k)=>pct(r.filter(x=>x.mode===k)),flag=r=>!r?'':r.stable?'ok':r.peak?'mid':'bad'
+$('line').firstChild.style.width=rows.length/2.8+'%'
+$('status').textContent=rows.length==280?'已完成全部核验':'进度仅含已重放记录，每 45 秒刷新'
+$('metrics').innerHTML=[['核验进度',rows.length+' / 280'],['总体持续达标',pct(rows)],['按键 STEP',rate(rows,'step')],['点选可用 POINT',rate(rows,'point')],['几何抓起',pct(hand(rows),'lifted')]].map(([n,v])=>'<section>'+n+'<b>'+v+'</b></section>').join('')
+$('stages').innerHTML=['A','B','C'].map((s,i)=>{let r=rows.filter(x=>x.stage===s);return '<tr>'+[['A · 基线','B · 开发','C · 冻结验收'][i],r.length+' / '+[56,56,168][i],rate(r,'step'),rate(r,'point'),pct(hand(r)),pct(hand(r),'lifted'),r.length?(r.reduce((a,b)=>a+b.count,0)/r.length).toFixed(1):'—'].map(x=>'<td>'+x+'</td>').join('')+'</tr>'}).join('')
+let tasks=[...new Set(plan.map(e=>e.task))],mp=new Map(rows.map(x=>[x.episode,x]))
+let html='<tr><th>任务</th>'+Array.from({length:10},(_,i)=>'<th>组 '+(i+1)+'</th>').join('')+'</tr>'
+for(let task of tasks){html+='<tr><td>'+task+'</td>';for(let g=1;g<=10;g++){html+='<td style="white-space:nowrap" class="'+([2,4].includes(g)?'split':'')+'">';for(let m of ['step','point']){let e=plan.find(x=>x.group===g&&x.task===task&&x.mode===m),r=mp.get(e.episode);html+='<button data-idx="'+e.episode+'" title="第 '+e.episode+' 轮" class="'+flag(r)+'" '+(r?'':'disabled')+'>'+m[0].toUpperCase()+'</button>'}html+='</td>'}html+='</tr>'}
+$('map').innerHTML=html
+function select(i){let r=mp.get(i);if(!r)return
+ document.querySelectorAll('[data-idx]').forEach(b=>b.classList.toggle('sel',+b.dataset.idx===i))
+ $('title').textContent='#'+i+' · '+r.task
+ $('flag').className='label '+flag(r);$('flag').textContent=r.stable?'持续达标':r.peak?'短暂达标':'未达标'
+ $('detail').textContent=r.mode.toUpperCase()+' · Seed '+r.seed+' · '+r.count+' 条指令 · '+r.steps+' 环境步'
+ $('player').src=r.clip||'';$('raw').href=r.clip||'';$('raw').hidden=!r.clip;$('trace').href=r.log
+ $('notes').textContent='图中点选 '+r.point_actions+' 次，闭合 '+r.closes+' 次。'+(r.lifted===null?'':'最高升高 '+r.peak_z_mm+' mm，双指接触且提起最长 '+r.supported_ms+' ms。')
+ let other=rows.find(x=>x.task===r.task&&x.seed===r.seed&&x.mode!==r.mode)
+ $('switch').disabled=!other;$('switch').onclick=()=>select(other.episode)
+}
+$('map').onclick=e=>{if(e.target.dataset.idx)select(+e.target.dataset.idx)}
+if(rows.length)select(rows.length===280?158:rows[rows.length-1].episode)
+</script></body></html>

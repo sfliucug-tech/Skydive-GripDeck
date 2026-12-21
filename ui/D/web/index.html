@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GripDeck · Simulation lab</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 40 40" width="36" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#2548d4"/><g fill="none" stroke="#fff" stroke-width="3"><path d="M20 6v8M10 28l-4-9 7-6h14l7 6-4 9"/><path d="M15 23h10v10H15z"/></g></svg>GripDeck <small>SIM · D</small></div><span id="suite">MUJOCO</span><div id="run" class="mono"></div><button id="lang">EN</button></header>
+<div id="setup" hidden><select id="task" aria-label="Task"></select><select id="mode" aria-label="Mode"><option value="point">Point</option><option value="step">Step</option></select><label>Seed <input type="number" id="seed" min="0" max="2147483647"></label><button id="new"></button></div>
+<section class="brief"><div><div class="over" id="tag">G R I P D E C K</div><h1 id="goal">加载中…</h1></div><div id="outcome"></div><button id="end"></button></section>
+<div class="views">
+<article><div class="cap"><b id="top"></b><small>XY　↑ +Y　→ +X</small></div><div class="frame"><img id="xy" alt="XY"><svg id="svgxy" viewBox="0 0 640 448"></svg></div></article>
+<article><div class="cap"><b id="front"></b><small>XZ　↑ +Z　→ +X</small></div><div class="frame"><img id="xz" alt="XZ"><svg id="svgxz" viewBox="0 0 640 448"></svg></div></article>
+<article><div class="cap"><b id="scene"></b><small id="bot"></small></div><div class="frame"><img id="iso" alt="3D"></div></article>
+</div>
+<div class="guide"><div><b class="cyan">⊕</b><span id="tcp"></span></div><div id="marker"><b class="amber">◎</b><span id="target"></span></div><label><input type="checkbox" checked id="grid"><span id="scale"></span></label><span id="tip"></span></div>
+<div class="readings"><div><small id="cta"></small><b id="steps">—</b></div><div><small id="label"></small><b id="status">—</b></div><div><small id="mm"></small><b id="actual" class="mono">—</b></div><div><small id="labelgrip"></small><b id="grip">—</b></div><div><small id="tickLabel"></small><b id="ticks">—</b></div></div>
+<aside id="measurements"><span id="feedback"></span><b id="contact"></b><span id="span"></span><span id="remaining"></span></aside>
+<div id="controls">
+<article><div class="cap"><b id="title1"></b><small>MM</small></div><div class="buttons" id="size"></div></article>
+<article><div class="cap"><b id="title2"></b><small>XY ・ Z</small></div><div class="buttons" id="moves"></div></article>
+<article><div class="cap"><b id="title3"></b><small>TOOL</small></div><div class="buttons" id="fingers"></div></article>
+</div>
+<footer><span id="log"></span><span class="mono" id="state">...</span></footer>
+</main></body></html>

@@ -1,0 +1,1264 @@
+{
+  "A": {
+    "total": {
+      "n": 56,
+      "stable": 46,
+      "peak": 48,
+      "commands": 8.79,
+      "total_commands": 492,
+      "count_transport": 8,
+      "transport": 8,
+      "grasp": 8,
+      "grasp_and_goal": 8,
+      "both_fingers": 8,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 46,
+        "budget": 6,
+        "horizon": 4
+      }
+    },
+    "pairs": {
+      "n": 28,
+      "both": 23,
+      "only_step": 0,
+      "only_point": 0,
+      "neither": 5,
+      "delta": 0,
+      "commands_delta": -1.5714285714285714,
+      "second_minus_first": 0,
+      "no_point_use": 0
+    },
+    "step": {
+      "n": 28,
+      "stable": 23,
+      "peak": 24,
+      "commands": 9.57,
+      "total_commands": 268,
+      "count_transport": 4,
+      "transport": 4,
+      "grasp": 4,
+      "grasp_and_goal": 4,
+      "both_fingers": 4,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 23,
+        "budget": 3,
+        "horizon": 2
+      }
+    },
+    "point": {
+      "n": 28,
+      "stable": 23,
+      "peak": 24,
+      "commands": 8,
+      "total_commands": 224,
+      "count_transport": 4,
+      "transport": 4,
+      "grasp": 4,
+      "grasp_and_goal": 4,
+      "both_fingers": 4,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 23,
+        "horizon": 2,
+        "budget": 3
+      }
+    },
+    "tasks": {
+      "FetchPickAndPlace-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 9,
+        "total_commands": 36,
+        "count_transport": 4,
+        "transport": 4,
+        "grasp": 4,
+        "grasp_and_goal": 4,
+        "both_fingers": 4,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchPush-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 8,
+        "total_commands": 32,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchReach-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 3.25,
+        "total_commands": 13,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchSlide-v4": {
+        "n": 4,
+        "stable": 0,
+        "peak": 1,
+        "commands": 13.75,
+        "total_commands": 55,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "horizon": 4
+        }
+      },
+      "button-press-topdown-v3": {
+        "n": 4,
+        "stable": 2,
+        "peak": 3,
+        "commands": 15.5,
+        "total_commands": 62,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 2,
+          "budget": 2
+        }
+      },
+      "button-press-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 5,
+        "total_commands": 20,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "coffee-button-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 4.75,
+        "total_commands": 19,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "door-open-v3": {
+        "n": 4,
+        "stable": 0,
+        "peak": 0,
+        "commands": 18,
+        "total_commands": 72,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "budget": 4
+        }
+      },
+      "drawer-close-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 3,
+        "total_commands": 12,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "drawer-open-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 10.75,
+        "total_commands": 43,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "pick-place-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 6.75,
+        "total_commands": 27,
+        "count_transport": 4,
+        "transport": 4,
+        "grasp": 4,
+        "grasp_and_goal": 4,
+        "both_fingers": 4,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "push-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 12.5,
+        "total_commands": 50,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "reach-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 4,
+        "total_commands": 16,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "window-open-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 8.75,
+        "total_commands": 35,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      }
+    }
+  },
+  "B": {
+    "total": {
+      "n": 56,
+      "stable": 51,
+      "peak": 51,
+      "commands": 8.25,
+      "total_commands": 462,
+      "count_transport": 8,
+      "transport": 8,
+      "grasp": 8,
+      "grasp_and_goal": 8,
+      "both_fingers": 8,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 51,
+        "horizon": 4,
+        "budget": 1
+      }
+    },
+    "pairs": {
+      "n": 28,
+      "both": 25,
+      "only_step": 1,
+      "only_point": 0,
+      "neither": 2,
+      "delta": -0.03571428571428571,
+      "commands_delta": -1.3571428571428572,
+      "second_minus_first": 0.03571428571428571,
+      "no_point_use": 0
+    },
+    "step": {
+      "n": 28,
+      "stable": 26,
+      "peak": 26,
+      "commands": 8.93,
+      "total_commands": 250,
+      "count_transport": 4,
+      "transport": 4,
+      "grasp": 4,
+      "grasp_and_goal": 4,
+      "both_fingers": 4,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 26,
+        "horizon": 2
+      }
+    },
+    "point": {
+      "n": 28,
+      "stable": 25,
+      "peak": 25,
+      "commands": 7.57,
+      "total_commands": 212,
+      "count_transport": 4,
+      "transport": 4,
+      "grasp": 4,
+      "grasp_and_goal": 4,
+      "both_fingers": 4,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 25,
+        "horizon": 2,
+        "budget": 1
+      }
+    },
+    "tasks": {
+      "FetchPickAndPlace-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 8,
+        "total_commands": 32,
+        "count_transport": 4,
+        "transport": 4,
+        "grasp": 4,
+        "grasp_and_goal": 4,
+        "both_fingers": 4,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchPush-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 3.75,
+        "total_commands": 15,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchReach-v4": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 2.5,
+        "total_commands": 10,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "FetchSlide-v4": {
+        "n": 4,
+        "stable": 0,
+        "peak": 0,
+        "commands": 15.25,
+        "total_commands": 61,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "horizon": 4
+        }
+      },
+      "button-press-topdown-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 12,
+        "total_commands": 48,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "button-press-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 9,
+        "total_commands": 36,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "coffee-button-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 5,
+        "total_commands": 20,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "door-open-v3": {
+        "n": 4,
+        "stable": 3,
+        "peak": 3,
+        "commands": 14.25,
+        "total_commands": 57,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 3,
+          "budget": 1
+        }
+      },
+      "drawer-close-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 4.25,
+        "total_commands": 17,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "drawer-open-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 7,
+        "total_commands": 28,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "pick-place-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 9.5,
+        "total_commands": 38,
+        "count_transport": 4,
+        "transport": 4,
+        "grasp": 4,
+        "grasp_and_goal": 4,
+        "both_fingers": 4,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "push-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 13.25,
+        "total_commands": 53,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "reach-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 3.25,
+        "total_commands": 13,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      },
+      "window-open-v3": {
+        "n": 4,
+        "stable": 4,
+        "peak": 4,
+        "commands": 8.5,
+        "total_commands": 34,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 4
+        }
+      }
+    }
+  },
+  "C": {
+    "total": {
+      "n": 168,
+      "stable": 144,
+      "peak": 146,
+      "commands": 8.33,
+      "total_commands": 1399,
+      "count_transport": 24,
+      "transport": 23,
+      "grasp": 23,
+      "grasp_and_goal": 22,
+      "both_fingers": 24,
+      "physical_only": 1,
+      "goal_only": 1,
+      "stop_reasons": {
+        "stable": 144,
+        "horizon": 15,
+        "budget": 9
+      }
+    },
+    "pairs": {
+      "n": 84,
+      "both": 67,
+      "only_step": 3,
+      "only_point": 7,
+      "neither": 7,
+      "delta": 0.047619047619047616,
+      "commands_delta": -1.2976190476190477,
+      "second_minus_first": -0.07142857142857142,
+      "no_point_use": 0,
+      "p_exact": 0.34375,
+      "interval": [
+        -0.03571,
+        0.14286
+      ],
+      "command_interval": [
+        -2.39286,
+        -0.25
+      ]
+    },
+    "step": {
+      "n": 84,
+      "stable": 70,
+      "peak": 71,
+      "commands": 8.98,
+      "total_commands": 754,
+      "count_transport": 12,
+      "transport": 11,
+      "grasp": 11,
+      "grasp_and_goal": 10,
+      "both_fingers": 12,
+      "physical_only": 1,
+      "goal_only": 1,
+      "stop_reasons": {
+        "stable": 70,
+        "budget": 7,
+        "horizon": 7
+      }
+    },
+    "point": {
+      "n": 84,
+      "stable": 74,
+      "peak": 75,
+      "commands": 7.68,
+      "total_commands": 645,
+      "count_transport": 12,
+      "transport": 12,
+      "grasp": 12,
+      "grasp_and_goal": 12,
+      "both_fingers": 12,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 74,
+        "horizon": 8,
+        "budget": 2
+      }
+    },
+    "tasks": {
+      "FetchPickAndPlace-v4": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 9.17,
+        "total_commands": 110,
+        "count_transport": 12,
+        "transport": 12,
+        "grasp": 11,
+        "grasp_and_goal": 11,
+        "both_fingers": 12,
+        "physical_only": 0,
+        "goal_only": 1,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "FetchPush-v4": {
+        "n": 12,
+        "stable": 8,
+        "peak": 10,
+        "commands": 9.42,
+        "total_commands": 113,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 8,
+          "horizon": 4
+        }
+      },
+      "FetchReach-v4": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 2.42,
+        "total_commands": 29,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "FetchSlide-v4": {
+        "n": 12,
+        "stable": 1,
+        "peak": 1,
+        "commands": 13.75,
+        "total_commands": 165,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "horizon": 11,
+          "stable": 1
+        }
+      },
+      "button-press-topdown-v3": {
+        "n": 12,
+        "stable": 11,
+        "peak": 11,
+        "commands": 11.92,
+        "total_commands": 143,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 11,
+          "budget": 1
+        }
+      },
+      "button-press-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 5.83,
+        "total_commands": 70,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "coffee-button-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 5.33,
+        "total_commands": 64,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "door-open-v3": {
+        "n": 12,
+        "stable": 6,
+        "peak": 6,
+        "commands": 16.42,
+        "total_commands": 197,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "budget": 6,
+          "stable": 6
+        }
+      },
+      "drawer-close-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 4.17,
+        "total_commands": 50,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "drawer-open-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 7.75,
+        "total_commands": 93,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "pick-place-v3": {
+        "n": 12,
+        "stable": 11,
+        "peak": 11,
+        "commands": 8.33,
+        "total_commands": 100,
+        "count_transport": 12,
+        "transport": 11,
+        "grasp": 12,
+        "grasp_and_goal": 11,
+        "both_fingers": 12,
+        "physical_only": 1,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 11,
+          "budget": 1
+        }
+      },
+      "push-v3": {
+        "n": 12,
+        "stable": 11,
+        "peak": 11,
+        "commands": 11.08,
+        "total_commands": 133,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 11,
+          "budget": 1
+        }
+      },
+      "reach-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 3.83,
+        "total_commands": 46,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      },
+      "window-open-v3": {
+        "n": 12,
+        "stable": 12,
+        "peak": 12,
+        "commands": 7.17,
+        "total_commands": 86,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 12
+        }
+      }
+    }
+  },
+  "all": {
+    "total": {
+      "n": 280,
+      "stable": 241,
+      "peak": 245,
+      "commands": 8.4,
+      "total_commands": 2353,
+      "count_transport": 40,
+      "transport": 39,
+      "grasp": 39,
+      "grasp_and_goal": 38,
+      "both_fingers": 40,
+      "physical_only": 1,
+      "goal_only": 1,
+      "stop_reasons": {
+        "stable": 241,
+        "budget": 16,
+        "horizon": 23
+      }
+    },
+    "pairs": {
+      "n": 140,
+      "both": 115,
+      "only_step": 4,
+      "only_point": 7,
+      "neither": 14,
+      "delta": 0.02142857142857143,
+      "commands_delta": -1.3642857142857143,
+      "second_minus_first": -0.03571428571428571,
+      "no_point_use": 0
+    },
+    "step": {
+      "n": 140,
+      "stable": 119,
+      "peak": 121,
+      "commands": 9.09,
+      "total_commands": 1272,
+      "count_transport": 20,
+      "transport": 19,
+      "grasp": 19,
+      "grasp_and_goal": 18,
+      "both_fingers": 20,
+      "physical_only": 1,
+      "goal_only": 1,
+      "stop_reasons": {
+        "stable": 119,
+        "budget": 10,
+        "horizon": 11
+      }
+    },
+    "point": {
+      "n": 140,
+      "stable": 122,
+      "peak": 124,
+      "commands": 7.72,
+      "total_commands": 1081,
+      "count_transport": 20,
+      "transport": 20,
+      "grasp": 20,
+      "grasp_and_goal": 20,
+      "both_fingers": 20,
+      "physical_only": 0,
+      "goal_only": 0,
+      "stop_reasons": {
+        "stable": 122,
+        "horizon": 12,
+        "budget": 6
+      }
+    },
+    "tasks": {
+      "FetchPickAndPlace-v4": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 8.9,
+        "total_commands": 178,
+        "count_transport": 20,
+        "transport": 20,
+        "grasp": 19,
+        "grasp_and_goal": 19,
+        "both_fingers": 20,
+        "physical_only": 0,
+        "goal_only": 1,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "FetchPush-v4": {
+        "n": 20,
+        "stable": 16,
+        "peak": 18,
+        "commands": 8,
+        "total_commands": 160,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 16,
+          "horizon": 4
+        }
+      },
+      "FetchReach-v4": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 2.6,
+        "total_commands": 52,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "FetchSlide-v4": {
+        "n": 20,
+        "stable": 1,
+        "peak": 2,
+        "commands": 14.05,
+        "total_commands": 281,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "horizon": 19,
+          "stable": 1
+        }
+      },
+      "button-press-topdown-v3": {
+        "n": 20,
+        "stable": 17,
+        "peak": 18,
+        "commands": 12.65,
+        "total_commands": 253,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 17,
+          "budget": 3
+        }
+      },
+      "button-press-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 6.3,
+        "total_commands": 126,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "coffee-button-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 5.15,
+        "total_commands": 103,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "door-open-v3": {
+        "n": 20,
+        "stable": 9,
+        "peak": 9,
+        "commands": 16.3,
+        "total_commands": 326,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "budget": 11,
+          "stable": 9
+        }
+      },
+      "drawer-close-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 3.95,
+        "total_commands": 79,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "drawer-open-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 8.2,
+        "total_commands": 164,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "pick-place-v3": {
+        "n": 20,
+        "stable": 19,
+        "peak": 19,
+        "commands": 8.25,
+        "total_commands": 165,
+        "count_transport": 20,
+        "transport": 19,
+        "grasp": 20,
+        "grasp_and_goal": 19,
+        "both_fingers": 20,
+        "physical_only": 1,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 19,
+          "budget": 1
+        }
+      },
+      "push-v3": {
+        "n": 20,
+        "stable": 19,
+        "peak": 19,
+        "commands": 11.8,
+        "total_commands": 236,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 19,
+          "budget": 1
+        }
+      },
+      "reach-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 3.75,
+        "total_commands": 75,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      },
+      "window-open-v3": {
+        "n": 20,
+        "stable": 20,
+        "peak": 20,
+        "commands": 7.75,
+        "total_commands": 155,
+        "count_transport": 0,
+        "transport": 0,
+        "grasp": 0,
+        "grasp_and_goal": 0,
+        "both_fingers": 0,
+        "physical_only": 0,
+        "goal_only": 0,
+        "stop_reasons": {
+          "stable": 20
+        }
+      }
+    }
+  }
+}

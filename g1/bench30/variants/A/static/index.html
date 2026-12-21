@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G1 SIM V2 · 抓取实验台</title><link rel="stylesheet" href="/v2.css"><script defer src="/v2.js"></script></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 36 36" width="32" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 13V5h8m12 0h8v8m0 10v8h-8m-12 0H4v-8"/><circle cx="18" cy="18" r="7"/><path d="M15 18h6m-3-3v6"/></svg><b>G1 抓取实验台</b><strong>SIM V2</strong></div>
+<b id="trial"></b><span id="prev"></span><button data-a="reset">本轮放弃</button><span hidden id="rec"></span><button hidden id="record"></button><a hidden id="save"></a></header>
+<section class="views">
+<article><div class="cap"><b>俯视 · 平面</b><span>↑ 前伸　→ 右移</span></div><div class="screen"><img id="top" alt="仿真正交俯视"><svg id="topGrid" viewBox="0 0 640 400"></svg></div></article>
+<article><div class="cap"><b>平视 · 高度</b><span>↑ 抬高　→ 右移</span></div><div class="screen"><img id="front" alt="仿真正交平视"><svg id="frontGrid" viewBox="0 0 640 400"></svg></div></article>
+<article><div class="cap"><b>第一视角</b><div class="group"><button id="rgb" aria-pressed="true">RGB</button><button id="dep">深度</button></div></div><div class="screen"><img id="eye" alt="头部相机"></div></article>
+</section>
+<div class="legend"><span>仿真辅助视图　<span class="l">⊕ 左手</span>　<span class="r">⊕ 右手</span>　十字为手内估计中心</span><label><input type="checkbox" id="grid" checked> 网格 40 mm / 格</label><label><input type="checkbox" id="markers" checked> 手部标记</label><label><input type="checkbox" id="zoom"> 中心放大 1.5×</label></div>
+<section class="feed" aria-live="polite"><div><small id="count">第 0 步</small><b id="balance">连接中</b></div><div id="task"><small>抓取状态</small><b id="result">—</b></div><div><small>最近动作</small><b id="last">—</b></div><div><small>同向腕移 · 目标 / 实测</small><b id="travel">—</b></div><div><small>执行反馈</small><b id="notice">等待数据</b></div></section>
+<section class="tuning"><div><b>手臂步长</b><small>mm</small><div class="group" id="length"></div></div><div><b>转腕角度</b><div class="group" id="rotation"></div></div><button data-a="hold" class="hold">保持稳定</button></section>
+<section id="arms"></section>
+<details><summary>移动与腰部　<span>下肢、转向与身体姿态</span></summary><div id="bodyKeys"></div></details>
+<footer><b>动作记录</b><span id="history">暂无动作</span></footer>
+</main></body></html>

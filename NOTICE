@@ -1,4 +1,4 @@
-GripDeck 0.1.0
+GripDeck 0.2.0
 Copyright 2026 GripDeck contributors
 
 Original GripDeck code is offered under the Apache License, Version 2.0.
@@ -20,3 +20,11 @@ The demonstration shows locally rendered simulation runs. No third-party
 mesh or texture files are distributed in the source archive.
 MuJoCo is distributed under Apache-2.0. The external FFmpeg binary is
 provided separately by imageio-ffmpeg and subject to its own terms.
+
+Optional G1 simulation track
+The g1/ directory includes simulation code adapted from Skydive-Humanoid by
+Shengqian Chen, revision d44abb3de723d0de91893a589eece384d15d820a.
+https://github.com/ShengqianChen/Skydive-Humanoid
+Apache-2.0. Retained upstream notices and license texts are in g1/notices/.
+See g1/README.md for changes, attribution, the separate asset dependency
+and the observation conditions used by the historical trials.

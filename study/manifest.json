@@ -1,0 +1,2522 @@
+[
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1003,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 1
+  },
+  {
+    "task": "push-v3",
+    "seed": 1009,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 2
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1013,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 3
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1004,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 4
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1001,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 5
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1008,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 6
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1002,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 7
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1005,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 8
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1006,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 9
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1011,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 10
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1010,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 11
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1012,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 12
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1000,
+    "mode": "step",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 13
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1007,
+    "mode": "point",
+    "group": 1,
+    "leg": 1,
+    "stage": "A",
+    "episode": 14
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1003,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 15
+  },
+  {
+    "task": "push-v3",
+    "seed": 1009,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 16
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1013,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 17
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1004,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 18
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1001,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 19
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1008,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 20
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1002,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 21
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1005,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 22
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1006,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 23
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1011,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 24
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1010,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 25
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1012,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 26
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1000,
+    "mode": "point",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 27
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1007,
+    "mode": "step",
+    "group": 1,
+    "leg": 2,
+    "stage": "A",
+    "episode": 28
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1103,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 29
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1112,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 30
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1110,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 31
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1113,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 32
+  },
+  {
+    "task": "push-v3",
+    "seed": 1109,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 33
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1111,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 34
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1107,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 35
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1100,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 36
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1104,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 37
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1108,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 38
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1105,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 39
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1101,
+    "mode": "step",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 40
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1106,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 41
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1102,
+    "mode": "point",
+    "group": 2,
+    "leg": 1,
+    "stage": "A",
+    "episode": 42
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1103,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 43
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1112,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 44
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1110,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 45
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1113,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 46
+  },
+  {
+    "task": "push-v3",
+    "seed": 1109,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 47
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1111,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 48
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1107,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 49
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1100,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 50
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1104,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 51
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1108,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 52
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1105,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 53
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1101,
+    "mode": "point",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 54
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1106,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 55
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1102,
+    "mode": "step",
+    "group": 2,
+    "leg": 2,
+    "stage": "A",
+    "episode": 56
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1202,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 57
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1208,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 58
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1201,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 59
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1203,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 60
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1206,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 61
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1210,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 62
+  },
+  {
+    "task": "push-v3",
+    "seed": 1209,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 63
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1205,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 64
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1212,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 65
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1200,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 66
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1213,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 67
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1204,
+    "mode": "step",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 68
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1211,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 69
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1207,
+    "mode": "point",
+    "group": 3,
+    "leg": 1,
+    "stage": "B",
+    "episode": 70
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1202,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 71
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1208,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 72
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1201,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 73
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1203,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 74
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1206,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 75
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1210,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 76
+  },
+  {
+    "task": "push-v3",
+    "seed": 1209,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 77
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1205,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 78
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1212,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 79
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1200,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 80
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1213,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 81
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1204,
+    "mode": "point",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 82
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1211,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 83
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1207,
+    "mode": "step",
+    "group": 3,
+    "leg": 2,
+    "stage": "B",
+    "episode": 84
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1301,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 85
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1313,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 86
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1312,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 87
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1310,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 88
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1311,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 89
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1300,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 90
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1303,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 91
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1308,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 92
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1304,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 93
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1307,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 94
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1306,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 95
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1302,
+    "mode": "point",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 96
+  },
+  {
+    "task": "push-v3",
+    "seed": 1309,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 97
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1305,
+    "mode": "step",
+    "group": 4,
+    "leg": 1,
+    "stage": "B",
+    "episode": 98
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1301,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 99
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1313,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 100
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1312,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 101
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1310,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 102
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1311,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 103
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1300,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 104
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1303,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 105
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1308,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 106
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1304,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 107
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1307,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 108
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1306,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 109
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1302,
+    "mode": "step",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 110
+  },
+  {
+    "task": "push-v3",
+    "seed": 1309,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 111
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1305,
+    "mode": "point",
+    "group": 4,
+    "leg": 2,
+    "stage": "B",
+    "episode": 112
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1403,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 113
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1405,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 114
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1407,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 115
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1406,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 116
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1411,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 117
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1408,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 118
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1400,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 119
+  },
+  {
+    "task": "push-v3",
+    "seed": 1409,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 120
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1410,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 121
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1402,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 122
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1412,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 123
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1413,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 124
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1404,
+    "mode": "step",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 125
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1401,
+    "mode": "point",
+    "group": 5,
+    "leg": 1,
+    "stage": "C",
+    "episode": 126
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1403,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 127
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1405,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 128
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1407,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 129
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1406,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 130
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1411,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 131
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1408,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 132
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1400,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 133
+  },
+  {
+    "task": "push-v3",
+    "seed": 1409,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 134
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1410,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 135
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1402,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 136
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1412,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 137
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1413,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 138
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1404,
+    "mode": "point",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 139
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1401,
+    "mode": "step",
+    "group": 5,
+    "leg": 2,
+    "stage": "C",
+    "episode": 140
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1502,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 141
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1501,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 142
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1503,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 143
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1512,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 144
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1504,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 145
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1508,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 146
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1510,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 147
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1511,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 148
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1513,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 149
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1500,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 150
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1507,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 151
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1506,
+    "mode": "point",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 152
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1505,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 153
+  },
+  {
+    "task": "push-v3",
+    "seed": 1509,
+    "mode": "step",
+    "group": 6,
+    "leg": 1,
+    "stage": "C",
+    "episode": 154
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1502,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 155
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1501,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 156
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1503,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 157
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1512,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 158
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1504,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 159
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1508,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 160
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1510,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 161
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1511,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 162
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1513,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 163
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1500,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 164
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1507,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 165
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1506,
+    "mode": "step",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 166
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1505,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 167
+  },
+  {
+    "task": "push-v3",
+    "seed": 1509,
+    "mode": "point",
+    "group": 6,
+    "leg": 2,
+    "stage": "C",
+    "episode": 168
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1606,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 169
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1610,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 170
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1600,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 171
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1607,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 172
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1601,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 173
+  },
+  {
+    "task": "push-v3",
+    "seed": 1609,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 174
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1608,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 175
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1613,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 176
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1604,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 177
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1603,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 178
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1612,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 179
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1605,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 180
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1611,
+    "mode": "point",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 181
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1602,
+    "mode": "step",
+    "group": 7,
+    "leg": 1,
+    "stage": "C",
+    "episode": 182
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1606,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 183
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1610,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 184
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1600,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 185
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1607,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 186
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1601,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 187
+  },
+  {
+    "task": "push-v3",
+    "seed": 1609,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 188
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1608,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 189
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1613,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 190
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1604,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 191
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1603,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 192
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1612,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 193
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1605,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 194
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1611,
+    "mode": "step",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 195
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1602,
+    "mode": "point",
+    "group": 7,
+    "leg": 2,
+    "stage": "C",
+    "episode": 196
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1705,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 197
+  },
+  {
+    "task": "push-v3",
+    "seed": 1709,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 198
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1700,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 199
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1706,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 200
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1703,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 201
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1702,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 202
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1712,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 203
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1708,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 204
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1710,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 205
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1711,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 206
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1701,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 207
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1707,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 208
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1704,
+    "mode": "point",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 209
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1713,
+    "mode": "step",
+    "group": 8,
+    "leg": 1,
+    "stage": "C",
+    "episode": 210
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1705,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 211
+  },
+  {
+    "task": "push-v3",
+    "seed": 1709,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 212
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1700,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 213
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1706,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 214
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1703,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 215
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1702,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 216
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1712,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 217
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1708,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 218
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1710,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 219
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1711,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 220
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1701,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 221
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1707,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 222
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1704,
+    "mode": "step",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 223
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1713,
+    "mode": "point",
+    "group": 8,
+    "leg": 2,
+    "stage": "C",
+    "episode": 224
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1808,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 225
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1810,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 226
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1806,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 227
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1811,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 228
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1813,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 229
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1812,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 230
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1800,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 231
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1803,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 232
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1805,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 233
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1807,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 234
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1802,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 235
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1804,
+    "mode": "step",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 236
+  },
+  {
+    "task": "push-v3",
+    "seed": 1809,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 237
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1801,
+    "mode": "point",
+    "group": 9,
+    "leg": 1,
+    "stage": "C",
+    "episode": 238
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1808,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 239
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1810,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 240
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1806,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 241
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1811,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 242
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1813,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 243
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1812,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 244
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1800,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 245
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1803,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 246
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1805,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 247
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1807,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 248
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1802,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 249
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1804,
+    "mode": "point",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 250
+  },
+  {
+    "task": "push-v3",
+    "seed": 1809,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 251
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1801,
+    "mode": "step",
+    "group": 9,
+    "leg": 2,
+    "stage": "C",
+    "episode": 252
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1903,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 253
+  },
+  {
+    "task": "push-v3",
+    "seed": 1909,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 254
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1906,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 255
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1902,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 256
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1904,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 257
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1905,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 258
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1900,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 259
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1911,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 260
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1912,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 261
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1908,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 262
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1907,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 263
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1901,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 264
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1910,
+    "mode": "point",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 265
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1913,
+    "mode": "step",
+    "group": 10,
+    "leg": 1,
+    "stage": "C",
+    "episode": 266
+  },
+  {
+    "task": "button-press-topdown-v3",
+    "seed": 1903,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 267
+  },
+  {
+    "task": "push-v3",
+    "seed": 1909,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 268
+  },
+  {
+    "task": "drawer-open-v3",
+    "seed": 1906,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 269
+  },
+  {
+    "task": "button-press-v3",
+    "seed": 1902,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 270
+  },
+  {
+    "task": "coffee-button-v3",
+    "seed": 1904,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 271
+  },
+  {
+    "task": "drawer-close-v3",
+    "seed": 1905,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 272
+  },
+  {
+    "task": "reach-v3",
+    "seed": 1900,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 273
+  },
+  {
+    "task": "FetchSlide-v4",
+    "seed": 1911,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 274
+  },
+  {
+    "task": "pick-place-v3",
+    "seed": 1912,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 275
+  },
+  {
+    "task": "door-open-v3",
+    "seed": 1908,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 276
+  },
+  {
+    "task": "window-open-v3",
+    "seed": 1907,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 277
+  },
+  {
+    "task": "FetchReach-v4",
+    "seed": 1901,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 278
+  },
+  {
+    "task": "FetchPush-v4",
+    "seed": 1910,
+    "mode": "step",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 279
+  },
+  {
+    "task": "FetchPickAndPlace-v4",
+    "seed": 1913,
+    "mode": "point",
+    "group": 10,
+    "leg": 2,
+    "stage": "C",
+    "episode": 280
+  }
+]

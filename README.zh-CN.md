@@ -1,50 +1,58 @@
-# GripDeck · 屏幕智能体操控实验台
+<p align="center"><img src="docs/wordmark.svg" alt="GripDeck 机器人操作界面对照实验" width="100%"></p>
 
-[English](README.md) · [实验协议](docs/protocol.md) · [首轮数据](docs/results.md) · [原始轨迹](examples/README.md) · [后续实验设计](docs/roadmap.md)
+<p align="center"><a href="README.md">English</a> · <a href="study/主报告.md">研究报告</a> · <a href="study/metrics.csv">逐轮数据</a> · <a href="https://github.com/sfliucug-tech/GripDeck/releases/tag/v0.2.0">实验录像</a> · <a href="g1/README.md">G1 实验</a></p>
 
-同一个屏幕智能体、同一个机器人、同一个场景，仅改变可用的操作方式，会发生什么？GripDeck 把这个问题变成可重放的配对实验。默认仅使用本机仿真，没有真机入口。操作员可以是人，也可以是能够看屏幕、操作网页的智能体。
+**机器人、任务和起始状态都相同，只让智能体多一种操作方式，结果会怎样？** GripDeck 把这个问题做成可重放的配对实验。STEP 使用方向按钮，POINT 保留全部按钮，额外允许在画面上点选位置。每对实验使用相同观测信息、相机和动作预算。
 
-![四个实际仿真片段](docs/demo.gif)
+项目起点是 **Shengqian Chen 的 [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)**。我们在它的 G1 仿真基础上改进了操作与反馈，随后为 Sawyer 和 Fetch 单独实现了跨任务对照、轨迹核验和决策分支。感谢原作者开源。[查看上游版本与衍生工作](g1/README.md)
 
-上图为四轮实测的仿真器视角，慢放并在较短片段末帧停留。左上、右上分别为 Sawyer 和 Fetch 搬放，左下为滑窗，右下为开抽屉。
+![Skydive 独立操作的四个先导实验片段](docs/demo.gif)
 
-## 五分钟上手
+上图是两种机械臂搬放、开抽屉和滑窗的实测慢放。记录的是仿真器视角。以下结果来自另外开展的 280 轮实验。
 
-推荐 Apple Silicon 和 Python 3.12。Linux 需要可用的 OpenGL 显示环境。先进入源码目录。
+## 结果
+
+14 项任务，每项 10 个种子，两种操作条件，共 140 对。前 112 轮用于基线和界面开发，后 168 轮冻结版本验收。Skydive 自主选择动作，无 VLA 和预设抓取序列。
+
+| 冻结验收 | STEP 按键 | POINT 可点选 |
+|---|---:|---:|
+| 连续达标 | 70/84（83.3%） | 74/84（88.1%） |
+| 平均动作指令 | 8.98 | 7.68 |
+| 仅本条件通过 | 3 | 7 |
+
+点选模式平均少用 **1.30 条动作指令**，95% 分层自助区间为 −2.39 至 −0.25。成功率差为 +4.76 个百分点，95% 区间为 −3.57 至 +14.29，双侧精确 McNemar 检验 p = 0.344。现有证据不足以确认成功率提高。指令数不包括切档和推理等待，不能直接换算成时间。
+
+![冻结验收的逐任务对比](study/paired.svg)
+
+### 三个值得复查的样本
+
+- **第 138 轮**　物体已经提起，几何距离规则却漏判了接触。我们保留原始结果，并用双指受力做事后复核。
+- **第 158 轮**　物体升高了 81.1 mm，在发出松手指令前就回落了。配对的第 144 轮用 6 条动作指令完成搬放。
+- **第 206 轮**　滑块曾满足持续 0.10 秒的成功门槛。在离线副本中多保持 40 毫秒后，它又滑出了目标区。
+
+[主报告](study/主报告.md) · [配对数据](study/pairs.csv) · [全部原始轨迹](study/runs) · [复核记录](study/replay.txt)
+
+## 本地运行
+
+推荐 Python 3.12 和可用的 OpenGL 图形环境。已在 Apple Silicon 上实测。
 
 ```bash
+git clone https://github.com/sfliucug-tech/GripDeck.git
+cd GripDeck
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install .
 python -m gripdeck --open
 ```
 
-打开浏览器后可选择任务、模式和种子，点击「新场景」。绿色十字表示夹爪中心。带明确空间目标的任务会额外显示金色目标环。两种模式的观察信息相同。界面右上角可切换中英文。
+在[本地控制台](http://127.0.0.1:18771/)选择任务和种子。青色十字代表夹爪中心，金色圆环标示适用任务的目标。点选只把投影差换算为最大 120 mm 的相对位移，程序不吸附物体。可由人操作，也可以另外打开 Skydive。启动器不会调用大模型或连接真机。
 
-| 模式 | 操作 |
-|---|---|
-| STEP | 选择步长，使用方向按钮、开合或等待 |
-| POINT | 保留上述按钮，另外允许点击俯视图或平视图指定平面内的相对位移，每次最多 120 mm |
+只核验 280 条轨迹无需 Skydive。运行 `python -m gripdeck --verify study/runs/*/*.jsonl` 即可。若需观看录像，下载 [GripDeck-Media.zip](https://github.com/sfliucug-tech/GripDeck/releases/download/v0.2.0/GripDeck-Media.zip)，解压到仓库根目录，再用浏览器打开 `study/index.html`。选择任意任务和种子即可查看相应录像、动作数和配对轮。
 
-位移来自点击位置与夹爪中心的投影差。程序不会识别物体或生成抓取动作。一次界面操作可能消耗多个仿真步。Fetch 的部分任务固定夹爪，相关按钮自动禁用。
+[复现指南](README-280.md) · [从失败动作前恢复仿真](examples/README.md) · [研究方法](docs/study.md)
 
-## 本地实验
+## G1 与许可
 
-```bash
-python -m gripdeck --pilot --actor Skydive --out study --open
-# 第一批结束后，在启动终端按 Ctrl+C 关闭，再开始第二批。
-python -m gripdeck --extension --seed 171 --actor Skydive --port 18772 --out study --open
-python -m gripdeck.report study
-python -m gripdeck --verify study/*/*.jsonl
-```
+G1 独立实验使用 [Skydive-Humanoid d44abb3](https://github.com/ShengqianChen/Skydive-Humanoid/tree/d44abb3de723d0de91893a589eece384d15d820a) 的仿真和全身控制基础。历史多视角抓取成功 25/30，新位置为 7/10。后续头部 RGB 单视角版本完成了软件测试，尚无自主抓取成功率。两者均不计入 280 轮。
 
-前两条命令只启动本地实验台。Skydive 需另外从 ChatGPT 桌面端启用，分别提交[第一批](docs/prompt.zh.txt)和[第二批](docs/extension.zh.txt)任务。也可自己操作并改用 human 标签。每批顺序交替，后半程对相同初始状态换一种界面。每次复现实验请使用新目录，避免重复配对。
-
-结果在 study/index.html，包含同步录像、动作、实测位移与可复制的分支命令。录像来自仿真器，不含桌面和推理等待时间。运行原始日志重放不需要连接大模型。命令示例见 [examples](examples/README.md)。
-
-## 结果边界
-
-- Meta-World 选用 Sawyer V3 的目标可观测类。Gymnasium-Robotics 使用 Fetch v4。两者均基于 MuJoCo。
-- 曾达标表示任一原生环境步返回成功。持续达标要求指令结束时连续成功至少 0.10 秒。这是自定义稳定性检查，不能代替各 benchmark 的完整协议。
-- 演示只覆盖每个任务一个种子，不能推断普遍优势。屏幕操作者可能延续先前经验。实时耗时字段还包含环境加载后的空闲时间。
-- 本项目源自对 Skydive-Humanoid 的实验探索。新代码独立实现，不包含 G1 的模型权重、相机地址、账号或控制驱动。第三方依赖、场景素材各自遵循上游条款。见 [NOTICE](NOTICE)。
+本仓库不含 G1 权重、现场设备信息或真机驱动。代码采用 [Apache-2.0](LICENSE)。上游 [Anchor 1 模型](https://github.com/ArchonRobotics/anchor) 权重适用单独的非商业许可，详见 [NOTICE](NOTICE) 和[上游说明](https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/NOTICE.md)。

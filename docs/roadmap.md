@@ -1,4 +1,6 @@
-# Next experiment · interface transfer
+# Study planning notes · interface transfer
+
+This is the original planning document. The [completed study](study.md) records the implemented design, deviations and results.
 
 The pilot asks whether an interface changes behavior on a single reset per task. The next experiment should measure variation across resets before changing more controls.
 

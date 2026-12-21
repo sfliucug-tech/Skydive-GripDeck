@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GripDeck • Paired runs</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f3f8;color:#182746;font:15px/1.45 -apple-system,"PingFang SC",sans-serif}main{max-width:1320px;width:96%;margin:auto;padding:24px 0}
+header,.line,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-1px}h2{font-size:20px}a{color:#2348c6;text-decoration:none}small,.sub{color:#586484;font-size:13px}.tag{font:bold 12px Menlo,monospace;color:#2546bc;letter-spacing:.8px}
+#metrics,#view,.layout{display:grid;gap:12px}#metrics{grid-template-columns:repeat(4,1fr);margin:20px 0}#metrics section{padding:14px 20px;border-radius:13px;background:#1a2a52;color:#fff}#metrics b{display:block;font-size:29px}#metrics section:first-child{background:#2648ca}
+.layout{grid-template-columns:250px minmax(0,1fr)}#view{grid-template-columns:1fr 1fr}
+nav,article{background:white;border:1px solid #dfe5ef;border-radius:12px;padding:14px;min-width:0}
+button{font:inherit;cursor:pointer;border:0;background:transparent;color:inherit;border-radius:7px}
+nav button{display:flex;justify-content:space-between;text-align:left;width:100%;padding:7px;gap:4px;font-size:13px}nav button.active,nav button:hover{background:#e7edff;color:#2546bc}
+.ok,.partial,.no{color:#007557;font-weight:650}.partial{color:#a95d03}.no{color:#8d4860}
+video{display:block;width:100%;background:#162344;border-radius:8px;margin:12px 0;aspect-ratio:10/7}
+.line{padding:7px 2px}.badge{background:#2546bc;color:#fff;padding:8px 14px}
+.tape{display:flex;gap:3px;flex-wrap:wrap;margin:10px 0}.tape button{background:#e7edf7;min-width:24px;padding:4px;font:13px Menlo,monospace}
+.tape button.sel{box-shadow:inset 0 0 0 2px #2648ca}
+code{display:block;padding:10px;border-radius:6px;background:#f0f3f9;overflow-wrap:anywhere;font-size:12px;user-select:all}
+.report{margin-top:18px;background:#fff;border-radius:10px;padding:16px}p{margin:6px 0}footer{margin:16px 0}
+@media(max-width:980px){.layout{display:block}nav{display:flex;overflow-x:auto;margin-bottom:10px}nav button{min-width:174px}#metrics{grid-template-columns:1fr 1fr}}@media(max-width:640px){#view{grid-template-columns:1fr}}
+</style></head>
+<body><main><header><div><span class="tag">GRIPDECK    /    SCREEN AGENT LAB</span><h1>界面对照实验 · Paired runs</h1></div><a href="episodes.csv">逐轮结果 CSV ↗</a></header>
+<div id="metrics"></div><div class="layout"><nav id="nav"></nav><div><div class="line"><h2 id="task"></h2><button id="play" class="badge">同步播放 · Replay</button></div><div id="view"></div>
+<div class="report"><b>如何读这组结果 · How to read</b>
+<p>STEP 只能用方向键控件。POINT 在相同控件上增加俯视与平视点选。两列重放各自的实际轨迹，不共享动作。视角与标记一致。</p>
+<p>✓ 连续达标至少 0.10 秒　◐ 曾达标，未连续保持　× 从未达标。各任务使用环境原生判据。点击下方的动作序号，查看在该动作之前切换界面、重新决策的命令。</p>
+<p class="sub">Videos show simulation samples at 20 fps. Commands and native steps are separate budgets. A fork starts before the selected command. Run it from this results directory with GripDeck installed. Evidence from single seeds cannot establish a general performance advantage.</p></div>
+</div></div><footer class="sub">MuJoCo · Meta-World / Gymnasium-Robotics　|　Exploratory evaluation · 非官方排行榜成绩</footer></main>
+<script>
+const pairs=/*DATA*/, $=k=>document.getElementById(k)
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const modes=['step','point'], all=pairs.flatMap(p=>modes.map(m=>p[m]).filter(Boolean))
+const mark=r=>!r?'—':r.stable?'<span class="ok">✓</span>':r.peak?'<span class="partial">◐</span>':'<span class="no">×</span>'
+$('metrics').innerHTML=[['Episodes · 轮次',all.length],['Ever · 曾达标',all.filter(r=>r.peak).length+' / '+all.length],...modes.map(k=>{let g=all.filter(r=>r.mode===k);return [k.toUpperCase()+' · 持续达标',g.filter(r=>r.stable).length+' / '+g.length]})].map(([k,v])=>'<section>'+k+'<b>'+v+'</b></section>').join('')
+$('nav').innerHTML=pairs.map((p,i)=>'<button data-i="'+i+'"><span>'+esc(p.task)+'</span><span>'+mark(p.step)+' '+mark(p.point)+'</span></button>').join('')
+function show(i){
+ const p=pairs[i]
+ Array.from($('nav').children).forEach((b,k)=>b.classList.toggle('active',k===i))
+ $('task').textContent=p.title+'   /   '+p.task+'   ·   Seed '+p.seed
+ $('view').innerHTML=''
+ for(const k of modes){
+  const r=p[k],a=document.createElement('article')
+  $('view').append(a)
+  if(!r){a.textContent='—';continue}
+  a.innerHTML='<div class="line"><b>'+k.toUpperCase()+'　'+mark(r)+'</b><a href="'+esc(r.log)+'">JSONL ↗</a></div>'+(r.clip?'<video preload="metadata" controls muted playsinline src="'+esc(r.clip)+'"></video>':'')+'<div class="line"><b>'+r.count+' 次指令</b>'+r.steps+' 环境步　'+esc(r.reason)+'</div><div class="tape"></div><p></p><small>从这一步之前分叉 · Fork before</small><code></code>'
+  const tape=a.querySelector('.tape')
+  r.moves.forEach((e,j)=>{
+    const b=document.createElement('button')
+    b.className=e.stable?'ok':e.peak?'partial':''
+    b.textContent=j+1;tape.append(b)
+    b.onclick=()=>{
+     Array.from(tape.children).forEach(x=>x.classList.toggle('sel',x===b))
+     a.querySelector('p').textContent=e.command.op+' '+(e.command.mm??'')+'   ·   Δ '+e.actual.map(n=>n.toFixed(1)).join(', ')+' mm'
+     a.querySelector('code').textContent='python -m gripdeck --fork '+r.log+' --at '+j+' --mode '+(k==='point'?'step':'point')+' --open'
+    }
+  })
+  tape.lastChild?.click()
+ }
+}
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)}
+$('play').onclick=()=>document.querySelectorAll('video').forEach(v=>{v.currentTime=0;v.play()})
+show(0)
+</script></body></html>

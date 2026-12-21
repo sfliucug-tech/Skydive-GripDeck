@@ -1,0 +1,15 @@
+﻿task,step,point,total,ever,step_cmd,point_cmd,all20
+FetchPickAndPlace-v4,6,6,12,12,10.17,8.17,20
+FetchPush-v4,4,4,8,10,10,8.83,16
+FetchReach-v4,6,6,12,12,2.83,2,20
+FetchSlide-v4,1,0,1,1,13.5,14,1
+button-press-topdown-v3,5,6,11,11,13,10.83,17
+button-press-v3,6,6,12,12,6.67,5,20
+coffee-button-v3,6,6,12,12,6,4.67,20
+door-open-v3,2,4,6,6,16.67,16.17,9
+drawer-close-v3,6,6,12,12,3.83,4.5,20
+drawer-open-v3,6,6,12,12,9.5,6,20
+pick-place-v3,5,6,11,11,10.67,6,19
+push-v3,5,6,11,11,12.33,9.83,19
+reach-v3,6,6,12,12,4.17,3.5,20
+window-open-v3,6,6,12,12,6.33,8,20

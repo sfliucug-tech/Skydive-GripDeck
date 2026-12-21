@@ -1,0 +1,17 @@
+{
+  "gripdeck/world.py": "0cb9272f1de2ff0643e1d6c945f677e0b7550a848418812a5128a98e53d228a2",
+  "gripdeck/run.py": "9ac8d076dbb14e844e5ba83fec08b13cb4eb5632490a3213c75fb1b9e43c7910",
+  "gripdeck/__init__.py": "c3a2fbca2c7e10bf33da7fe40d694154fc19929366d8019c5fa49a82ad52ded3",
+  "gripdeck/optics.py": "078e1e57908bb3403b701f1e85cb76235a1c02b052451966fadfb6cf4d225212",
+  "gripdeck/__main__.py": "5da18d5582fc0db1f7a04e3668b929e6498b09dbd6579c6e0ce72a684c051f36",
+  "gripdeck/report.py": "e4aeb037f2f54db393a43fbf29d54953206ae311d0766dcf4ec915b47d43e64a",
+  "ui/B/web/ui.js": "505d26d146c1db0b91e6b00394e07454c78d58432af6f7a47ba843a16aaa1217",
+  "ui/B/web/index.html": "ef4814a6cd7d6c33c30cdd4c18dc4ed406fcec7e7a1d904e6d13308a64dc1143",
+  "ui/B/web/__init__.py": "1497130b86dbf1d16429d5bba9c0811f193aff828357c0789512a9490a8d5391",
+  "ui/B/web/style.css": "5e419465f970c7cffcfefeca7e719a27df760064e72b7c76c37a9606eeb51551",
+  "ui/B/web/report.html": "32ce8caf67fa82301cb7be9abfdaee6b55986b37909ddbc9abb4d620f350cd19",
+  "study/manifest.json": "51946d7fed44349f9d445a1e9e816b2a4c5c5073e7ca066cf721197dda2c4b2c",
+  "study/prompt.txt": "424c47601fac971093d8dfc929c26cd17869d5b893f50cf762821e751f3d36c3",
+  "study/protocol.md": "ad710b6052970e532245cbfdef6df59c79ac2c6fc20197be1fb30d8cb56c7937",
+  "study280.py": "90f2d1b7b3b46be80e7916d4cb905e8b7dd0feb7bddd30ae207f47a42083406c"
+}
