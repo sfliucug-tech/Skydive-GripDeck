@@ -28,23 +28,93 @@ Watch the hand after it lifts the object. In [Step #158](study/runs/C/46-pick-pl
 
 ## Did pointing help across tasks?
 
-**The agent used fewer commands. The evidence for more successful attempts was inconclusive.** We ran 280 episodes across Sawyer and Fetch, using 112 for development and reserving 168 for evaluation after the interface was fixed.
+**Skydive used 14.5% fewer motion commands when it could point.** The difference in success rates was less clear. We ran 280 episodes on 14 tasks. After 112 baseline and development runs, we froze the interface and tested 84 new starting states twice each.
 
-| Held-out comparison · 84 matched pairs | Step | Point available |
-|---|---:|---:|
-| Mean motion commands per episode | 8.98 | **7.68** |
-| Success held for at least 0.10 seconds | 70/84 (83.3%) | 74/84 (88.1%) |
+| Held-out evaluation · 84 matched pairs | Step | Point available | Point − Step |
+|---|---:|---:|---:|
+| Mean motion commands per episode | 8.98 | **7.68** | −1.30 |
+| Total motion commands | 754 | **645** | −109 |
+| Reached the goal at least once | 71/84 (84.5%) | 75/84 (89.3%) | +4.76 pp |
+| Sustained success for ≥0.10 s | 70/84 (83.3%) | 74/84 (88.1%) | +4.76 pp |
 
-Point used **1.30 fewer motion commands** on average. That measures actions sent to the simulator, not time spent thinking or selecting controls. Seven pairs passed only with Point, three only with Step. One screen agent ran the study, so results may differ for other agents.
+**Where did the savings come from?** Point used fewer commands in 55 pairs, the same number in 14 and more in 15. For Sawyer pick-and-place, the average fell from 10.67 to 6.00. For sliding a window open, it rose from 6.33 to 8.00. Motion commands exclude selecting a step size and waiting for the agent to think.
 
 <details>
-<summary>See the task breakdown, uncertainty and failure cases</summary>
+<summary><b>Which tasks benefited? All 14 tasks, with videos</b></summary>
 
-![Sustained success across 14 tasks](study/paired.svg)
+Each row covers six matched starting states, with one run per interface per state. Command averages include failures. Linked task names open selected replays.
 
-The 95% hierarchical bootstrap interval for Point minus Step was −2.39 to −0.25 commands and −3.57 to +14.29 percentage points for success (exact two-sided McNemar p = 0.344). The two hardest held-out tasks were sliding the puck (1/12) and opening a hinged door (6/12).
+| Robot | Task | Step passed | Point passed | Step commands | Point commands |
+|---|---|---:|---:|---:|---:|
+| Sawyer | Reach | 6/6 | 6/6 | 4.17 | 3.50 |
+| Sawyer | Push a puck | 5/6 | 6/6 | 12.33 | 9.83 |
+| Sawyer | [Pick and place ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer) | 5/6 | 6/6 | 10.67 | 6.00 |
+| Sawyer | [Open a drawer ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#drawer) | 6/6 | 6/6 | 9.50 | 6.00 |
+| Sawyer | Close a drawer | 6/6 | 6/6 | 3.83 | 4.50 |
+| Sawyer | Press a front button | 6/6 | 6/6 | 6.67 | 5.00 |
+| Sawyer | [Press a top button ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#button) | 5/6 | 6/6 | 13.00 | 10.83 |
+| Sawyer | Press a coffee machine button | 6/6 | 6/6 | 6.00 | 4.67 |
+| Sawyer | Slide a window open | 6/6 | 6/6 | 6.33 | 8.00 |
+| Sawyer | [Open a hinged door ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#hinge) | 2/6 | 4/6 | 16.67 | 16.17 |
+| Fetch | Reach | 6/6 | 6/6 | 2.83 | 2.00 |
+| Fetch | [Push a block ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#push) | 4/6 | 4/6 | 10.00 | 8.83 |
+| Fetch | [Pick and place ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#lift) | 6/6 | 6/6 | 10.17 | 8.17 |
+| Fetch | [Slide a puck ↗](https://sfliucug-tech.github.io/GripDeck/?lang=en#slide) | 1/6 | 0/6 | 13.50 | 14.00 |
 
-[Study design and limits](docs/study.md) · [Per-task results](study/by_task.csv) · [All 280 traces](study/runs/) · [Replay checks](study/replay.txt)
+Eight tasks passed in all 12 attempts. Sliding the puck (11 failures) and opening the hinged door (6 failures) accounted for **17 of the 24 held-out failures**.
+
+![Sustained success across the 14 held-out tasks](study/paired.svg)
+
+[Task data](study/by_task.csv) · [Matched pairs](study/pairs.csv)
+
+</details>
+
+<details>
+<summary><b>How consistent was the advantage? Pair outcomes and uncertainty</b></summary>
+
+| Outcome from the same start | Pairs |
+|---|---:|
+| Both passed | 67 |
+| Only Point passed | 7 |
+| Only Step passed | 3 |
+| Neither passed | 7 |
+
+Even among the 67 pairs in which both passed, Point averaged 1.10 fewer commands. The agent used the image control at least once in all 84 Point episodes.
+
+Across all held-out pairs, the 95% hierarchical bootstrap interval for Point minus Step was **−2.39 to −0.25 commands**. For sustained success, it spanned **−3.57 to +14.29 percentage points** (two-sided exact McNemar *p* = 0.344). With only ten pairs differing in outcome, this study does not establish a success-rate gain. A single screen agent ran the trials, and earlier attempts may have influenced later ones.
+
+[Analysis and limitations](docs/study.md) · [Summary statistics](study/summary.json)
+
+</details>
+
+<details>
+<summary><b>Did the object stay in place? Grasp and persistence checks</b></summary>
+
+Across the 40 pick-and-place episodes in all phases, **39 reached sustained task success and 39 met the geometric lift criterion. Only 38 met both.** A geometric lift requires contact with both fingers while the object stays at least 30 mm above its initial height for 0.10 s.
+
+- [Trial 158 · Lifted, then dropped](https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer). The object rose 81.1 mm but slipped during transfer.
+- [Trial 138 · Delivered, but missed by the contact test](https://sfliucug-tech.github.io/GripDeck/?lang=en#lift). A separate force check detected a loaded grip while the simulated contact distance was slightly positive.
+- [Trial 206 · A puck that kept moving](https://sfliucug-tech.github.io/GripDeck/?lang=en#slide). It passed the original test and left the target region one simulator step later.
+
+We also replayed the 241 successful episodes offline, holding the grip unchanged with no further translation for about 0.50 s. **208 stayed successful, 30 lost success and 3 ran out of simulator time.** This extra check did not change the original scores.
+
+[Grasp data](study/grasp.csv) · [Force audit](study/force.csv) · [Persistence audit](study/retention.csv)
+
+</details>
+
+<details>
+<summary><b>How do the 280 episodes break down? Baseline, development and held-out results</b></summary>
+
+| Phase | Step sustained | Point sustained | Combined | Mean commands |
+|---|---:|---:|---:|---:|
+| Baseline | 23/28 | 23/28 | 46/56 (82.1%) | 8.79 |
+| Interface development | 26/28 | 25/28 | 51/56 (91.1%) | 8.25 |
+| Held-out evaluation | 70/84 | 74/84 | 144/168 (85.7%) | 8.33 |
+| All phases | 119/140 | 122/140 | **241/280 (86.1%)** | 8.40 |
+
+The agent issued 2,353 motion commands. The native success signal appeared in 245 episodes, including four that did not sustain it. One development pair already satisfied the goal at reset. Removing it gives 239/278 overall and leaves the held-out comparison unchanged. The phases used different seeds, so their scores cannot isolate the effect of the redesign.
+
+[Episode data](study/metrics.csv) · [All 280 traces](study/runs/) · [Replay checks](study/replay.txt) · [Reset audit](study/initial.csv)
 
 </details>
 
