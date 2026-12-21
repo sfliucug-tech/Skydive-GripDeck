@@ -1,10 +1,14 @@
-<p align="center"><img src="docs/wordmark.svg" alt="GripDeck · A robot simulator for agents that use a browser" width="100%"></p>
+<p align="center"><img src="docs/wordmark.svg" alt="GripDeck · Testing ChatGPT Skydive on simulated robots" width="100%"></p>
 
-**GripDeck is a browser-based robot simulator for testing AI agents.** Give an agent a goal like “move the block to the target.” It looks at the camera views, clicks the controls and checks what moved. If the block slips, you can replay the run, stop just before the drop and try a different move yourself.
+**Can ChatGPT Skydive operate a robot just by looking at a screen and clicking?** We gave it a simulated arm, a browser and a goal like “open the drawer.” Skydive chose each move from the camera views and feedback on the page. We gave it no sequence of actions and trained no new robot policy.
 
-If you build agents, you can see where a decision went wrong. If you design controls, you can test whether a different interface helps the same agent. **All 14 tasks run locally** without a physical robot. You can operate the panel yourself or start a browser agent separately. We used ChatGPT Skydive.
+**GripDeck is the open-source lab we built to test that idea.** Run 14 tasks on your laptop, compare two ways to control the same arm, or take over a recorded failure one move before the object slips. Try the controls yourself or bring another browser agent. No physical robot required.
 
-**[Watch 9 demos](https://sfliucug-tech.github.io/GripDeck/?lang=en)**　·　[Try it locally](#quick-start)　·　[Explore the data](docs/study.md)　·　[简体中文](README.zh-CN.md)
+**[▶ Watch 9 demos](https://sfliucug-tech.github.io/GripDeck/?lang=en)**　·　[Run locally](#quick-start)　·　[Explore 280 trials](docs/study.md)　·　[简体中文](README.zh-CN.md)
+
+⭐ **Want more Skydive robotics experiments?** [Star GripDeck](https://github.com/sfliucug-tech/GripDeck) or [suggest the next task](https://github.com/sfliucug-tech/GripDeck/issues/new?title=Task%20idea%3A%20).
+
+<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en"><img src="docs/demo.gif" width="812" alt="ChatGPT Skydive · Sawyer &amp; Fetch · MuJoCo"></a><br><sub>Four pilot runs in MuJoCo · Slowed simulation footage</sub></p>
 
 ## Why test the controls?
 

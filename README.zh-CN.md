@@ -1,10 +1,14 @@
-<p align="center"><img src="docs/wordmark-zh.svg" alt="GripDeck · 在浏览器里测试 AI 操控机械臂的能力" width="100%"></p>
+<p align="center"><img src="docs/wordmark-zh.svg" alt="GripDeck · 用 ChatGPT Skydive 操控仿真机器人" width="100%"></p>
 
-**GripDeck 是一个在浏览器里测试 AI 操控机械臂的仿真平台。** 你给出“把桌上的方块搬到目标区”这样的任务，AI 看画面、点按钮、根据反馈调整动作。如果方块掉了，你可以回放录像，停在掉落前一刻，接手试试另一种操作。
+**只靠看屏幕、点鼠标，ChatGPT Skydive 能操控机器人吗？** 我们给它一只仿真机械臂、一个网页和一个目标——把抽屉拉开。该往哪儿移、什么时候合拢夹爪、抓空了怎么调整，都由 Skydive 根据画面和反馈自己决定。我们没有预设动作顺序，也没有为这些任务训练新模型。
 
-开发智能体时，你可以用它定位失败的那一步。设计控制界面时，你可以用它比较同一个 AI 在两种界面下的表现。**14 个仿真任务都能在电脑上运行**，无需实体机器人。你可以自己操作，也可以另行启动能控制浏览器的 AI。我们用的是 ChatGPT Skydive。
+**GripDeck 是我们为此搭建的开源机器人实验台。** 一台电脑就能跑 14 个仿真任务。你可以自己操作，也可以换成其他能控制浏览器的 AI，比较同一只机械臂用按键和点选有什么不同。碰到失败案例，还能回到物体滑落前一步，接手试试另一种动作。
 
-**[在线观看 9 支演示](https://sfliucug-tech.github.io/GripDeck/?lang=zh)**　·　[本地运行](#本地运行)　·　[研究报告](study/主报告.md)　·　[English](README.md)
+**[▶ 在线看 9 支演示](https://sfliucug-tech.github.io/GripDeck/?lang=zh)**　·　[本地运行](#本地运行)　·　[查看 280 轮实验](study/主报告.md)　·　[English](README.md)
+
+⭐ **想看 Skydive 挑战更多机器人任务？** 欢迎给 [GripDeck 点个 Star](https://github.com/sfliucug-tech/GripDeck)，也可以[告诉我们下一个想看的任务](https://github.com/sfliucug-tech/GripDeck/issues/new?title=Task%20idea%3A%20)。
+
+<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh"><img src="docs/demo.gif" width="812" alt="ChatGPT Skydive · Sawyer &amp; Fetch · MuJoCo"></a><br><sub>四段 MuJoCo 先导实验慢放 · 搬放物体、滑动开窗和拉开抽屉</sub></p>
 
 ## 为什么我们开始研究操作界面？
 
