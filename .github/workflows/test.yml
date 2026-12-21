@@ -18,3 +18,4 @@ jobs:
       - run: xvfb-run -a python -m pytest -q
       - run: python -m build --wheel
       - run: node --check gripdeck/web/ui.js
+      - run: node --check docs/gallery.js

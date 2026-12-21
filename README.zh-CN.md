@@ -1,14 +1,39 @@
 <p align="center"><img src="docs/wordmark.svg" alt="GripDeck 机器人操作界面对照实验" width="100%"></p>
 
-<p align="center"><a href="README.md">English</a> · <a href="study/主报告.md">研究报告</a> · <a href="study/metrics.csv">逐轮数据</a> · <a href="https://github.com/sfliucug-tech/GripDeck/releases/tag/v0.2.0">实验录像</a> · <a href="g1/README.md">G1 实验</a></p>
+<p align="center"><b><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh">▶ 在线观看 9 支演示</a></b>　·　<a href="README.md">English</a>　·　<a href="#本地运行">本地运行</a>　·　<a href="study/主报告.md">研究报告</a>　·　<a href="study/pairs.csv">配对数据</a>　·　<a href="CITATION.cff">引用</a></p>
 
-**机器人、任务和起始状态都相同，只让智能体多一种操作方式，结果会怎样？** GripDeck 把这个问题做成可重放的配对实验。STEP 使用方向按钮，POINT 保留全部按钮，额外允许在画面上点选位置。每对实验使用相同观测信息、相机和动作预算。
+**同一台机器人，从同一个姿态出发。两边都抓起来了，为什么只有一边送到了？**
 
-项目起点是 **Shengqian Chen 的 [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)**。我们在它的 G1 仿真基础上改进了操作与反馈，随后为 Sawyer 和 Fetch 单独实现了跨任务对照、轨迹核验和决策分支。感谢原作者开源。[查看上游版本与衍生工作](g1/README.md)
+左侧，Skydive 只能用方向按钮移动夹爪，还没松手，物体就滑落了。右侧，Skydive 还可以直接点击画面指定移动位置，6 条指令就完成了搬放。换一批场景，点选还占优势吗？
 
-![Skydive 独立操作的四个先导实验片段](docs/demo.gif)
+<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#transfer"><img src="docs/films/transfer.gif" width="840" alt="Sawyer 搬放实验第 158 与 144 轮回放"></a><br><sub>Sawyer · 种子 1512 · 仿真慢放　 ·　<a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#transfer">播放高清对照</a>　 ·　<a href="study/runs/C/46-pick-place-v3-step-f67e93.jsonl">#158 Step</a>　 ·　<a href="study/runs/C/32-pick-place-v3-point-409be4.jsonl">#144 Point</a></sub></p>
 
-上图是两种机械臂搬放、开抽屉和滑窗的实测慢放。记录的是仿真器视角。以下结果来自另外开展的 280 轮实验。
+**GripDeck** 是一个研究操作界面如何影响屏幕智能体的开源机器人仿真平台。我们让 ChatGPT Skydive 观察网页、选择动作、根据反馈重试。实验没有为这些任务专门训练机器人模型。项目从 [Shengqian Chen 的 Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid) 起步，先扩展 G1 仿真，再为 Sawyer 和 Fetch 独立实现跨任务配对评测。
+
+## 我们的贡献
+
+| 研究问题 | GripDeck 提供的方法 |
+|---|---|
+| **换一种界面有用吗？** | [配对评测](study/pairs.csv)。同一机器人、初始状态、相机和动作预算，交替安排按键与可点选模式谁先出场。 |
+| **哪次决策改变了结果？** | [从轨迹中途分叉](examples/README.md)。选一条指令，验证并恢复之前的物理状态，保留剩余仿真步数，换操作者或界面继续试。 |
+| **抓起来后还能稳住吗？** | [在成功之后继续观察](study/retention.csv)。分开检查环境达标、持续达标、双指接触与离线延长后的表现。 |
+
+## 直接看决策过程
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#hinge"><img width="100%" src="docs/films/hinge.gif" alt="沿着铰链转动"><br><b>▶ 沿着铰链转动</b></a><br><sub>同一个门把手，两条不同的轨迹。</sub></td>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#fork"><img width="100%" src="docs/films/fork.gif" alt="从第 7 条指令重新开始"><br><b>▶ 从第 7 条指令重新开始</b></a><br><sub>同一先导实验状态，换种方式继续。</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#button"><img width="100%" src="docs/films/button.gif" alt="按到和按住的区别"><br><b>▶ 按到和按住的区别</b></a><br><sub>两边都触发了按钮，只有一边持续达标。</sub></td>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=zh#g1"><img width="100%" src="g1/recovery.gif" alt="G1 第三次尝试抓起罐子"><br><b>▶ G1 第三次尝试抓起罐子</b></a><br><sub>独立的早期多视角仿真。</sub></td>
+</tr>
+</table>
+
+[推方块](https://sfliucug-tech.github.io/GripDeck/?lang=zh#push)　 ·　[拉抽屉](https://sfliucug-tech.github.io/GripDeck/?lang=zh#drawer)　 ·　[复核抓取](https://sfliucug-tech.github.io/GripDeck/?lang=zh#lift)　 ·　[滑块越过目标](https://sfliucug-tech.github.io/GripDeck/?lang=zh#slide)
+
+9 支演示均为精选案例。配对影片按动作日志重放，较短片段停在最后一帧。分支与 G1 演示独立于 280 轮主实验。[视频制作与证据说明](docs/films/README.md)。
 
 ## 结果
 
@@ -24,6 +49,8 @@
 
 ![冻结验收的逐任务对比](study/paired.svg)
 
+40 轮搬放中，39 轮达到环境目标，39 轮满足几何抓起条件，同时满足两项的是 38 轮。要判断是否真正完成搬放，需要逐步核对接触和物体高度。
+
 ### 三个值得复查的样本
 
 - **第 138 轮**　物体已经提起，几何距离规则却漏判了接触。我们保留原始结果，并用双指受力做事后复核。
@@ -33,6 +60,8 @@
 [主报告](study/主报告.md) · [配对数据](study/pairs.csv) · [全部原始轨迹](study/runs) · [复核记录](study/replay.txt)
 
 ## 本地运行
+
+新版自由实验台支持悬停预览。虚线终点是限幅后的请求位置，动作执行后会显示实际位移。[原研究界面](ui/)保留了当时的设置，未使用这项新功能。
 
 推荐 Python 3.12 和可用的 OpenGL 图形环境。已在 Apple Silicon 上实测。
 

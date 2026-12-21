@@ -1,16 +1,43 @@
 <p align="center"><img src="docs/wordmark.svg" alt="GripDeck — paired controls for screen-based robot manipulation" width="100%"></p>
 
-<p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="docs/study.md">Study</a> · <a href="study/pairs.csv">Paired results</a> · <a href="https://github.com/sfliucug-tech/GripDeck/releases/tag/v0.2.0">Videos</a> · <a href="g1/">G1</a> · <a href="CITATION.cff">Cite</a></p>
+<p align="center"><b><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en">▶ Watch all 9 demos</a></b>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="#quick-start">Quick start</a>　·　<a href="docs/study.md">Study</a>　·　<a href="study/pairs.csv">Data</a>　·　<a href="CITATION.cff">Cite</a></p>
 
-**Does clicking directly on a robot’s camera view help a screen agent?** GripDeck runs the same manipulation task twice from the same initial state. In **Step**, the operator uses axis buttons. In **Point**, the operator can also choose a displacement in a camera pane. The robot, cameras, task, seed and command budget stay fixed within each pair.
+**Same robot. Same start. Both grippers lift the object. Only one delivers it.**
 
-The project began with [Shengqian Chen’s Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid). We extended its G1 simulation workflow and built an independent evaluation system for Sawyer and Fetch. [Upstream credit and BibTeX →](docs/related-work.md)
+On the left, Skydive uses direction buttons. The object slips before the gripper opens. On the right, Skydive can also point in the camera view. It delivers the object in six commands. How often does that advantage hold up?
 
-<p align="center"><img src="docs/demo.gif" width="812" alt="Sawyer and Fetch performing pick and place, sliding a window, and opening a drawer in MuJoCo."></p>
+<p align="center"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer"><img src="docs/films/transfer.gif" width="840" alt="Sawyer replay of matched trials 158 and 144"></a><br><sub>Sawyer · Seed 1512 · Slowed simulation replay　 ·　<a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer">Watch in HD</a>　 ·　<a href="study/runs/C/46-pick-place-v3-step-f67e93.jsonl">#158 Step</a>　 ·　<a href="study/runs/C/32-pick-place-v3-point-409be4.jsonl">#144 Point</a></sub></p>
 
-*Four pilot runs operated by ChatGPT Skydive. These clips show simulated motion, slowed for inspection. The results below come from a separate 280-episode study.*
+**GripDeck** is an open-source testbed for measuring how control interfaces affect screen agents. ChatGPT Skydive chose the actions in our study using the visible browser controls. No robot-specific model was trained for these trials. We started from [Shengqian Chen’s Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid), extended the G1 simulator, and built a separate matched evaluation for Sawyer and Fetch.
+
+## What GripDeck adds
+
+| Research question | What you can do |
+|---|---|
+| **Did the interface matter?** | [Match the initial state](study/pairs.csv) across Step and Point. Each pair gets the same robot, cameras, seed and motion budget. Order is counterbalanced. |
+| **Which decision changed the outcome?** | [Fork a replay](examples/README.md) at a chosen command. Resume with another operator or input mode, with the remaining simulator steps intact. |
+| **Did the grasp hold?** | [Check what happened after success](study/retention.csv). Separate the environment’s success bit from continuous success, bilateral finger contact and offline persistence. |
+
+## Watch the decisions
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#hinge"><img width="100%" src="docs/films/hinge.gif" alt="Following a hinge"><br><b>▶ Following a hinge</b></a><br><sub>The same handle, two different paths.</sub></td>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#fork"><img width="100%" src="docs/films/fork.gif" alt="Replay from command 7"><br><b>▶ Replay from command 7</b></a><br><sub>Two continuations of one pilot state.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#button"><img width="100%" src="docs/films/button.gif" alt="Touch versus hold"><br><b>▶ Touch versus hold</b></a><br><sub>Both touch the button. Only one sustains it.</sub></td>
+<td width="50%" valign="top"><a href="https://sfliucug-tech.github.io/GripDeck/?lang=en#g1"><img width="100%" src="g1/recovery.gif" alt="G1 recovers on attempt three"><br><b>▶ G1 recovers on attempt three</b></a><br><sub>A separate multi-view simulation.</sub></td>
+</tr>
+</table>
+
+[Push a block](https://sfliucug-tech.github.io/GripDeck/?lang=en#push)　 ·　[Open a drawer](https://sfliucug-tech.github.io/GripDeck/?lang=en#drawer)　 ·　[Inspect a lift](https://sfliucug-tech.github.io/GripDeck/?lang=en#lift)　 ·　[Catch a sliding puck](https://sfliucug-tech.github.io/GripDeck/?lang=en#slide)
+
+The nine clips are selected examples. The paired films are rendered from recorded simulation actions, with slower playback and a final-frame hold. The decision fork and G1 demo are outside the 280-episode study. [How the films were made](docs/films/README.md).
 
 ## What changed when the agent could point?
+
+**280 episodes · 14 tasks · 140 matched pairs.** We used 112 episodes for baseline and development, then froze the panel for 168 episodes on new seeds. Across all 40 transport trials, 39 reached the task goal and 39 met the geometric lift test. The two checks differed in [two revealing cases](docs/study.md#what-the-success-flag-missed).
 
 Across **84 held-out pairs**, access to point-and-move reduced the average number of motion commands by **1.30**. The difference in sustained success was less certain. Sliding a puck remained difficult even when the agent could point directly at the workspace.
 
@@ -32,6 +59,8 @@ The 95% hierarchical bootstrap interval for the success difference spans **−3.
 </details>
 
 ## Quick start
+
+The current sandbox previews the requested displacement on hover. A dashed line ends at the capped command position. The live readout reports the measured displacement after the move. The original study panels remain [frozen](ui/) and do not include this preview.
 
 Use Python 3.12 with an OpenGL display. Tested on Apple Silicon. On Linux, a virtual display with Mesa and Xvfb is an option.
 

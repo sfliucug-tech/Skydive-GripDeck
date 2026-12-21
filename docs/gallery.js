@@ -4,9 +4,19 @@ const $ = id => document.getElementById(id);
 const movie = $('video');
 let zh = new URLSearchParams(location.search).get('lang') === 'zh' || (!location.search && navigator.language.startsWith('zh'));
 const words = {
+  methods:['实验设计　 /　三种对照','DESIGN　 /　 THREE QUESTIONS'],
+  pairQ:['差别来自界面吗？','Was it the interface?'],
+  pairA:['重建同一种子对应的初始状态，核对物理状态摘要。机器人、相机和动作预算不变，只改变可用的操作方式。','Replay the same seed and verify that both simulations began in the same physical state. Keep the cameras and command limit fixed.'],
+  pairWatch:['比较开门路径 ↗','Compare paths ↗'],
+  forkQ:['失误前换个选择呢？','Could it recover?'],
+  forkA:['从一次已核验的中间状态继续，允许操作者换用另一种界面。之前消耗的环境步数仍然保留。','Restore a verified state before a mistake and change the available controls. The simulator keeps the steps already spent.'],
+  forkWatch:['看决策分支 ↗','See the decision fork ↗'],
+  holdQ:['达标后能保持多久？','Did success last?'],
+  holdA:['逐步记录环境的成功信号。另在离线副本中保持原有夹爪指令，观察物体能否留在目标区。','Track the success flag at each simulator step. In an offline copy, keep the grip unchanged and see whether the puck stays on target.'],
+  holdWatch:['看滑块案例 ↗','Watch the puck ↗'],
   study:['研究结果','Study'],label:['屏幕智能体实验台　 /　09 部演示','SCREEN AGENT LAB　 /　09 FILMS'],
   headline:['同一个起点，<em>两种操作方式。</em>','One starting state. <em>Two ways to move.</em>'],
-  intro:['Skydive 通过浏览器操控仿真机器人。当方向按钮旁多了一个直接点选的位置输入，机器人会做出怎样不同的动作？','Skydive operates simulated robots through a browser. Watch what changes when the same gripper can also move to a point in the image.'],
+  intro:['Skydive 用方向按钮操控机器人。如果还能直接点击画面指定位置，结果会有什么不同？','Skydive operates simulated robots through a browser. Watch what changes when the same gripper can also move to a point in the image.'],
   download:['下载 MP4 ↓','Download MP4 ↓'], next:['下一部 →','Next film →'],library:['演示目录','Film index'],
   timing:['两侧按相同时间比例慢放，较短片段停在末帧。动作标注由轨迹日志重建，画面来自仿真器，不含模型思考时间。最后一部 G1 录像为独立的原始仿真回放。','Paired clips use the same slow playback scale on both sides. The shorter clip freezes on its last frame. Command overlays are reconstructed from logs. Playback excludes thinking time. The final G1 clip is a separate simulator recording.'],
   results:['研究结果　 /　84 对冻结验收','THE STUDY　 /　84 HELD-OUT PAIRS'],
@@ -73,5 +83,9 @@ window.addEventListener('hashchange',()=>{let i=films.findIndex(f=>f.name===loca
 fetch('films/manifest.json').then(r=>r.json()).then(data=>{
  films=data;films.push({name:'g1',title:'G1 recovery',seconds:8.4,runs:[{id:30,path:'g1/bench30/rounds/30.jsonl'}]});
  index=Math.max(0,films.findIndex(f=>f.name===location.hash.slice(1)));
+ document.querySelectorAll('[data-film]').forEach(b=>b.onclick=()=>{
+   navigate(films.findIndex(f=>f.name===b.dataset.film));
+   movie.scrollIntoView({block:'center'})
+ });
  paint()
 }).catch(()=>{$('note').textContent='Serve the docs folder over HTTP to load the film index.'});
