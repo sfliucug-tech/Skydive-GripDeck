@@ -1,5 +1,5 @@
 'use strict';
-const repo = 'https://github.com/sfliucug-tech/GripDeck';
+const repo = 'https://github.com/sfliucug-tech/Skydive-GripDeck';
 const $ = id => document.getElementById(id);
 const movie = $('video');
 let zh = new URLSearchParams(location.search).get('lang') === 'zh' || (!location.search && navigator.language.startsWith('zh'));

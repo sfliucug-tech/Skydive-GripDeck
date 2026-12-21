@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GripDeck • Paired runs</title><style>
+<title>Skydive-GripDeck • Paired runs</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f1f3f8;color:#182746;font:15px/1.45 -apple-system,"PingFang SC",sans-serif}main{max-width:1320px;width:96%;margin:auto;padding:24px 0}
 header,.line,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
 h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-1px}h2{font-size:20px}a{color:#2348c6;text-decoration:none}small,.sub{color:#586484;font-size:13px}.tag{font:bold 12px Menlo,monospace;color:#2546bc;letter-spacing:.8px}
@@ -17,12 +17,12 @@ code{display:block;padding:10px;border-radius:6px;background:#f0f3f9;overflow-wr
 .report{margin-top:18px;background:#fff;border-radius:10px;padding:16px}p{margin:6px 0}footer{margin:16px 0}
 @media(max-width:980px){.layout{display:block}nav{display:flex;overflow-x:auto;margin-bottom:10px}nav button{min-width:174px}#metrics{grid-template-columns:1fr 1fr}}@media(max-width:640px){#view{grid-template-columns:1fr}}
 </style></head>
-<body><main><header><div><span class="tag">GRIPDECK    /    SCREEN AGENT LAB</span><h1>界面对照实验 · Paired runs</h1></div><a href="episodes.csv">逐轮结果 CSV ↗</a></header>
+<body><main><header><div><span class="tag">SKYDIVE-GRIPDECK    /    SCREEN AGENT LAB</span><h1>界面对照实验 · Paired runs</h1></div><a href="episodes.csv">逐轮结果 CSV ↗</a></header>
 <div id="metrics"></div><div class="layout"><nav id="nav"></nav><div><div class="line"><h2 id="task"></h2><button id="play" class="badge">同步播放 · Replay</button></div><div id="view"></div>
 <div class="report"><b>如何读这组结果 · How to read</b>
 <p>STEP 只能用方向键控件。POINT 在相同控件上增加俯视与平视点选。两列重放各自的实际轨迹，不共享动作。视角与标记一致。</p>
 <p>✓ 连续达标至少 0.10 秒　◐ 曾达标，未连续保持　× 从未达标。各任务使用环境原生判据。点击下方的动作序号，查看在该动作之前切换界面、重新决策的命令。</p>
-<p class="sub">Videos show simulation samples at 20 fps. Commands and native steps are separate budgets. A fork starts before the selected command. Run it from this results directory with GripDeck installed. Evidence from single seeds cannot establish a general performance advantage.</p></div>
+<p class="sub">Videos show simulation samples at 20 fps. Commands and native steps are separate budgets. A fork starts before the selected command. Run it from this results directory with Skydive-GripDeck installed. Evidence from single seeds cannot establish a general performance advantage.</p></div>
 </div></div><footer class="sub">MuJoCo · Meta-World / Gymnasium-Robotics　|　Exploratory evaluation · 非官方排行榜成绩</footer></main>
 <script>
 const pairs=/*DATA*/, $=k=>document.getElementById(k)

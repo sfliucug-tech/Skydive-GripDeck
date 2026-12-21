@@ -4,9 +4,9 @@
 
 ## One scene, two attempts
 
-Install GripDeck using the [quick start](../README.md#quick-start). Stop any running panel on port 18771 with Ctrl+C. Run commands from the repository root with the virtual environment active.
+Install Skydive-GripDeck using the [quick start](../README.md#quick-start). Stop any running panel on port 18771 with Ctrl+C. Run commands from the repository root with the virtual environment active.
 
-**1. Start a matched pair.** This opens two consecutive attempts at the same scene shown in the [transfer demo](https://sfliucug-tech.github.io/GripDeck/?lang=en#transfer).
+**1. Start a matched pair.** This opens two consecutive attempts at the same scene shown in the [transfer demo](https://sfliucug-tech.github.io/Skydive-GripDeck/?lang=en#transfer).
 
 ```bash
 python -m gripdeck --pair pick-place-v3 --seed 1512 --out my-pair --open
@@ -14,7 +14,7 @@ python -m gripdeck --pair pick-place-v3 --seed 1512 --out my-pair --open
 
 **2. Pick an operator.** Try it yourself, or open a screen agent separately. Give it the same goal for both attempts. Here is a sample goal.
 
-> Use only the visible GripDeck simulation controls. Move the object to the marked goal in both trials. Choose your own actions and stop when the session ends.
+> Use only the visible Skydive-GripDeck simulation controls. Move the object to the marked goal in both trials. Choose your own actions and stop when the session ends.
 
 In the first attempt, use the direction buttons. The second also lets you click in a plane. The top view controls horizontal motion. The front view controls horizontal and vertical motion. A single click requests at most 120 mm. The robot may move less if it meets resistance.
 
@@ -32,7 +32,7 @@ A single pair helps identify a failure worth testing. It cannot tell you how oft
 
 按[中文首页](../README.zh-CN.md#本地运行)安装项目，在启动终端按 Ctrl+C 关闭已经运行的实验台。在仓库根目录、虚拟环境已激活的状态下操作。
 
-**第一步，打开配对实验。** 下面的命令会连续加载两次[演示中的搬放场景](https://sfliucug-tech.github.io/GripDeck/?lang=zh#transfer)，物体和夹爪都从相同位置开始。
+**第一步，打开配对实验。** 下面的命令会连续加载两次[演示中的搬放场景](https://sfliucug-tech.github.io/Skydive-GripDeck/?lang=zh#transfer)，物体和夹爪都从相同位置开始。
 
 ```bash
 python -m gripdeck --pair pick-place-v3 --seed 1512 --out my-pair --open
@@ -40,7 +40,7 @@ python -m gripdeck --pair pick-place-v3 --seed 1512 --out my-pair --open
 
 **第二步，选一个操作者。** 可以自己操作，也可以另外打开能控制浏览器的 AI。两轮给它相同的目标。可以这样说。
 
-> 只用 GripDeck 仿真网页上可见的控件，把物体搬到标记位置。两轮都由你自己选择动作，显示测试结束时停止。
+> 只用 Skydive-GripDeck 仿真网页上可见的控件，把物体搬到标记位置。两轮都由你自己选择动作，显示测试结束时停止。
 
 第一轮只能用方向按钮，第二轮还能点击图像。俯视图控制桌面方向的移动，平视图控制左右和升降。单次点击最多请求移动 120 毫米，遇到阻力时实际位移可能更小。
 

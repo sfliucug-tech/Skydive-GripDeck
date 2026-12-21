@@ -19,5 +19,5 @@
 - [Archon Robotics, Anchor](https://github.com/ArchonRobotics/anchor) provides the G1 motion policy. Read the [upstream notices](https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/NOTICE.md) before using weights.
 - [Meta-World](https://github.com/Farama-Foundation/Metaworld) and [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics) supply the main study's environments. Their repositories include citations for the original benchmarks.
 - [MuJoCo](https://github.com/google-deepmind/mujoco) provides the physics solver and rendering engine.
-- [VIA](https://arxiv.org/abs/2607.11119) studies visual interfaces for robotic manipulation. GripDeck studies paired interface changes and reconstructing earlier decisions.
+- [VIA](https://arxiv.org/abs/2607.11119) studies visual interfaces for robotic manipulation. Skydive-GripDeck studies paired interface changes and reconstructing earlier decisions.
 - [OpenAI, Skydive](https://openai.com/index/meet-skydive/) served as a desktop operator. The dependency is external, and the code can also be operated manually.

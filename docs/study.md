@@ -50,7 +50,7 @@ python analysis280.py
 python -m pytest -q
 ```
 
-Replay uses the logged commands and compares native action vectors, per-tick success and selected state digests. It needs no model access. For end-to-end regeneration with video checks, download [GripDeck-Media.zip](https://github.com/sfliucug-tech/GripDeck/releases/download/v0.2.0/GripDeck-Media.zip) to the checkout. Extract from the repository root. An empty desktop environment may need Xvfb or EGL.
+Replay uses the logged commands and compares native action vectors, per-tick success and selected state digests. It needs no model access. For end-to-end regeneration with video checks, download [GripDeck-Media.zip](https://github.com/sfliucug-tech/Skydive-GripDeck/releases/download/v0.2.0/GripDeck-Media.zip) to the checkout. Extract from the repository root. An empty desktop environment may need Xvfb or EGL.
 
 ```bash
 unzip -n GripDeck-Media.zip

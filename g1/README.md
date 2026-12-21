@@ -21,7 +21,7 @@ The 30 historical trials used a fixed stance and 20 distinct can locations. The 
 
 ## Optional simulation
 
-Use an independent environment because these experiments require a different MuJoCo version. The upstream kit contains noncommercial model weights and model-specific metadata. Review its terms before downloading or running it. GripDeck does not distribute that kit. The following commands assume a Unix-like system and start from the GripDeck repository root.
+Use an independent environment because these experiments require a different MuJoCo version. The upstream kit contains noncommercial model weights and model-specific metadata. Review its terms before downloading or running it. Skydive-GripDeck does not distribute that kit. The following commands assume a Unix-like system and start from the Skydive-GripDeck repository root.
 
 ```bash
 python3.12 -m venv g1/.venv

@@ -24,3 +24,7 @@ h1{font-size:clamp(34px,4.4vw,72px);line-height:1.08;letter-spacing:-.05em;margi
 .cards h2{letter-spacing:-.03em;font-size:clamp(20px,2vw,29px);line-height:1.25;margin:10px 0}
 .cards p{color:var(--muted);margin-bottom:17px}.cards button{font-weight:600;color:var(--mint);margin-top:auto}
 @media(max-width:780px){.cards{grid-template-columns:1fr}.cards article+article{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}}
+
+.brand{white-space:nowrap}.brand-end{color:var(--mint)}
+@media(max-width:460px){.brand{font-size:18px;gap:5px}.brand svg{width:25px}nav{gap:9px;font-size:13px}#lang{min-width:40px;padding:5px 8px}}
+@media(max-width:360px){.brand svg{display:none}}

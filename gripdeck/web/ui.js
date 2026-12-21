@@ -51,7 +51,7 @@ function paint(){
  put('tag',d.task+'  ·  '+d.mode.toUpperCase()+'  /  SEED '+d.seed)
  put('goal',d.done?l('测试结束','Session complete'):l(spec.title_zh,spec.title))
  $('films').hidden=d.locked
- $('films').href='https://sfliucug-tech.github.io/GripDeck/?lang='+(zh?'zh':'en')
+ $('films').href='https://sfliucug-tech.github.io/Skydive-GripDeck/?lang='+(zh?'zh':'en')
  $('outcome').hidden=!d.locked
  put('outcome',d.locked?l('持稳通过 ','Confirmed ')+d.wins+' / '+d.total+(d.previous?l('　上轮 ',' · Last ')+(d.previous.stable?'✓':d.previous.peak?'◐':'×'):''):spec.family)
  put('run',d.locked?l('第 ','Trial ')+d.number+' / '+d.total+l(' 轮',''):'SANDBOX')

@@ -105,3 +105,7 @@ footer{padding:13px 1px 18px}
   #setup{display:grid;grid-template-columns:1fr 1fr;width:100%}#task,#seed{max-width:none;width:100%}
   footer{flex-wrap:wrap}#log{order:3;width:100%}#films{font-size:12px}
 }
+
+.brand{white-space:nowrap}.brand-end{color:var(--mint)}
+@media(max-width:470px){.brand{font-size:17px;gap:4px}.brand svg{width:23px}header,.nav{gap:7px}.pill{padding:3px 5px;font-size:10px}#lang{padding:5px 7px}}
+@media(max-width:360px){.brand svg{display:none}}

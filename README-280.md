@@ -1,6 +1,6 @@
-# GripDeck 280 · 研究复现说明
+# Skydive-GripDeck 280 · 研究复现说明
 
-完整视频与 G1 录像见 [发布附件](https://github.com/sfliucug-tech/GripDeck/releases/download/v0.2.0/GripDeck-Media.zip)。在仓库根目录解压后再做全流程核验。仅重放轨迹无需视频。
+完整视频与 G1 录像见 [发布附件](https://github.com/sfliucug-tech/Skydive-GripDeck/releases/download/v0.2.0/GripDeck-Media.zip)。在仓库根目录解压后再做全流程核验。仅重放轨迹无需视频。
 
 本目录由 GripDeck 源码提交 `2d0ba1f` 独立复制，保留原版和旧试验。原版入口见 README.zh-CN.md。实际研究使用 study280.py 和 feedback280.py。研究数据目录为 study。请在副本中运行新实验，防止参考记录和新试验混合。
 
