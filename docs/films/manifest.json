@@ -1,0 +1,226 @@
+[
+  {
+    "name": "transfer",
+    "title": "The transfer",
+    "caption": "Both grippers lift the object. Only one delivers it.",
+    "seconds": 13.3,
+    "runs": [
+      {
+        "task": "pick-place-v3",
+        "seed": 1512,
+        "start": "7c9b96a335103b9eef91dc838f21aac3698a0c9ce473eac23227bbf649d705bf",
+        "n": 18,
+        "path": "study/runs/C/46-pick-place-v3-step-f67e93.jsonl",
+        "sustained": false,
+        "ever": false,
+        "id": 158
+      },
+      {
+        "task": "pick-place-v3",
+        "seed": 1512,
+        "start": "7c9b96a335103b9eef91dc838f21aac3698a0c9ce473eac23227bbf649d705bf",
+        "n": 6,
+        "path": "study/runs/C/32-pick-place-v3-point-409be4.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 144
+      }
+    ]
+  },
+  {
+    "name": "hinge",
+    "title": "Around the hinge",
+    "caption": "The handle follows an arc as the door swings open.",
+    "seconds": 12.7,
+    "runs": [
+      {
+        "task": "door-open-v3",
+        "seed": 1608,
+        "start": "8f91fab6e6c5faf724cbb8b3092e32d79bf19c4a3835b4b475169c35e8f1bc3d",
+        "n": 18,
+        "path": "study/runs/C/63-door-open-v3-step-c64e7f.jsonl",
+        "sustained": false,
+        "ever": false,
+        "id": 175
+      },
+      {
+        "task": "door-open-v3",
+        "seed": 1608,
+        "start": "8f91fab6e6c5faf724cbb8b3092e32d79bf19c4a3835b4b475169c35e8f1bc3d",
+        "n": 15,
+        "path": "study/runs/C/77-door-open-v3-point-a3e88e.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 189
+      }
+    ]
+  },
+  {
+    "name": "push",
+    "title": "Beating the clock",
+    "caption": "Point reaches the target too late to verify persistence.",
+    "seconds": 7.7,
+    "runs": [
+      {
+        "task": "FetchPush-v4",
+        "seed": 1610,
+        "start": "d6cda471a82e9e3ed84ee84b5c80d3394e41f083882293bc9dddabd72221484d",
+        "n": 10,
+        "path": "study/runs/C/58-FetchPush-v4-step-ddc1f2.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 170
+      },
+      {
+        "task": "FetchPush-v4",
+        "seed": 1610,
+        "start": "d6cda471a82e9e3ed84ee84b5c80d3394e41f083882293bc9dddabd72221484d",
+        "n": 14,
+        "path": "study/runs/C/72-FetchPush-v4-point-c66bdf.jsonl",
+        "sustained": false,
+        "ever": true,
+        "id": 184
+      }
+    ]
+  },
+  {
+    "name": "button",
+    "title": "Press and hold",
+    "caption": "One hand touches the target. The other sustains the press.",
+    "seconds": 11.7,
+    "runs": [
+      {
+        "task": "button-press-topdown-v3",
+        "seed": 1403,
+        "start": "5bb3d55291e04233a042b5fb12d86c1eaa5ab23cb8d7a22d4febe94de3efaaff",
+        "n": 18,
+        "path": "study/runs/C/15-button-press-topdown-v3-step-eef3fc.jsonl",
+        "sustained": false,
+        "ever": false,
+        "id": 127
+      },
+      {
+        "task": "button-press-topdown-v3",
+        "seed": 1403,
+        "start": "5bb3d55291e04233a042b5fb12d86c1eaa5ab23cb8d7a22d4febe94de3efaaff",
+        "n": 11,
+        "path": "study/runs/C/01-button-press-topdown-v3-point-691698.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 113
+      }
+    ]
+  },
+  {
+    "name": "lift",
+    "title": "Two ways to lift",
+    "caption": "Both reach the goal. The contact diagnostics tell a different story.",
+    "seconds": 7.6,
+    "runs": [
+      {
+        "task": "FetchPickAndPlace-v4",
+        "seed": 1413,
+        "start": "98d5b21a650e28c2740da9e0730cc468608cad78ad25e91a041615b4af2051a0",
+        "n": 10,
+        "path": "study/runs/C/26-FetchPickAndPlace-v4-step-3562d0.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 138
+      },
+      {
+        "task": "FetchPickAndPlace-v4",
+        "seed": 1413,
+        "start": "98d5b21a650e28c2740da9e0730cc468608cad78ad25e91a041615b4af2051a0",
+        "n": 8,
+        "path": "study/runs/C/12-FetchPickAndPlace-v4-point-e3587a.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 124
+      }
+    ]
+  },
+  {
+    "name": "drawer",
+    "title": "Pull the drawer",
+    "caption": "Compare the number of commands needed to open the same drawer.",
+    "seconds": 8.8,
+    "runs": [
+      {
+        "task": "drawer-open-v3",
+        "seed": 1406,
+        "start": "200a8d6c4ec1a7134034eb56cff9f0d687a4440b1b204ac31c8bc67654002bf0",
+        "n": 11,
+        "path": "study/runs/C/04-drawer-open-v3-step-b75e24.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 116
+      },
+      {
+        "task": "drawer-open-v3",
+        "seed": 1406,
+        "start": "200a8d6c4ec1a7134034eb56cff9f0d687a4440b1b204ac31c8bc67654002bf0",
+        "n": 6,
+        "path": "study/runs/C/18-drawer-open-v3-point-748d0a.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 130
+      }
+    ]
+  },
+  {
+    "name": "slide",
+    "title": "A fleeting success",
+    "caption": "Step passes. In a separate continuation, the puck exits 40 ms later.",
+    "seconds": 7.7,
+    "runs": [
+      {
+        "task": "FetchSlide-v4",
+        "seed": 1711,
+        "start": "1aa25b48529d01868e502c5c20eac24d509ea7dd979b7521b4110a51e38c1378",
+        "n": 8,
+        "path": "study/runs/C/94-FetchSlide-v4-step-9a87f0.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 206
+      },
+      {
+        "task": "FetchSlide-v4",
+        "seed": 1711,
+        "start": "1aa25b48529d01868e502c5c20eac24d509ea7dd979b7521b4110a51e38c1378",
+        "n": 14,
+        "path": "study/runs/C/108-FetchSlide-v4-point-01fe2e.jsonl",
+        "sustained": false,
+        "ever": false,
+        "id": 220
+      }
+    ]
+  },
+  {
+    "name": "fork",
+    "title": "A second chance",
+    "caption": "Same state after command 7. Only the continuation changes.",
+    "seconds": 7.6,
+    "runs": [
+      {
+        "task": "FetchPush-v4",
+        "seed": 75,
+        "start": "5a8a1a17bda1d7018f94b1c160c9001bc0f783af8873a0ebc64d9db18e202c14",
+        "n": 9,
+        "path": "examples/branch/01-FetchPush-v4-step-d608be.jsonl",
+        "sustained": true,
+        "ever": true,
+        "id": 0
+      },
+      {
+        "task": "FetchPush-v4",
+        "seed": 75,
+        "start": "5a8a1a17bda1d7018f94b1c160c9001bc0f783af8873a0ebc64d9db18e202c14",
+        "n": 7,
+        "path": "examples/pairs/11-FetchPush-v4-point-8e4bf4.jsonl",
+        "sustained": false,
+        "ever": true,
+        "id": 0
+      }
+    ]
+  }
+]

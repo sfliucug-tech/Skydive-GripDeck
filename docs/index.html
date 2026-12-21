@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GripDeck · Robot manipulation, side by side</title>
+<meta name="description" content="Watch the same robot start from the same state with two control interfaces. Nine simulation films, 280 study episodes and replayable traces.">
+<meta name="theme-color" content="#0b1522"><meta property="og:title" content="GripDeck · A robot interface study in 280 episodes"><meta property="og:image" content="https://sfliucug-tech.github.io/GripDeck/films/transfer.jpg">
+<link rel="stylesheet" href="gallery.css"><script defer src="gallery.js"></script>
+</head>
+<body>
+<header><div class="wrap row"><a class="brand" href="#transfer"><svg width="34" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M20 3v10M9 29 4 18l10-6h12l10 6-5 11"/><rect x="15" y="23" width="10" height="11" rx="1" stroke="#fff"/></svg>GripDeck</a>
+<nav><a href="#study" data-i="study">Study</a><a href="https://github.com/sfliucug-tech/GripDeck">GitHub ↗</a><button id="lang">中文</button></nav></div></header>
+<main>
+<section class="wrap hero">
+<div class="kicker" data-i="label">SCREEN AGENT LAB　 /　 01–09</div>
+<h1 data-i="headline">One starting state. <em>Two ways to move.</em></h1>
+<p class="intro" data-i="intro">Skydive operates simulated robots through a browser. Watch what changes when the same gripper can also move to a point in the image.</p>
+<div class="deck">
+<div class="film">
+<video id="video" src="films/transfer.mp4" poster="films/transfer.jpg" playsinline muted controls preload="metadata" aria-label="GripDeck simulated trial replay"></video>
+<div class="info" aria-live="polite"><div class="row"><span id="seed" class="kicker"></span><a id="file" download data-i="download">Download MP4 ↓</a></div>
+<h2 id="title"></h2><p id="note"></p>
+<div class="row"><div id="links"></div><button id="next" data-i="next">Next film →</button></div></div>
+</div>
+<aside><div class="row listing"><b data-i="library">Film index</b><span class="kicker" id="num">01 / 09</span></div><div id="queue"></div></aside>
+</div>
+<p class="small" data-i="timing">Paired clips use the same playback scale on both sides. The shorter clip freezes on its last frame. The command overlays are reconstructed from logs. Simulator footage excludes thinking time.</p>
+</section>
+<section id="study"><div class="wrap">
+<div class="kicker" data-i="results">THE STUDY　 /　 84 HELD-OUT PAIRS</div>
+<h2 class="big" data-i="finding">Fewer commands. An open question about success.</h2>
+<p data-i="design">Both conditions share the same views and 18-command budget. Step offers axis buttons. Point adds a click in the top or front view. Both require the agent to make every decision.</p>
+<div class="table"><div class="grid"><span></span><b>STEP</b><b>POINT</b></div>
+<div class="grid"><span data-i="wins">Sustained success</span><strong>70 / 84</strong><strong>74 / 84</strong></div>
+<div class="grid"><span data-i="moves">Mean commands</span><strong>8.98</strong><strong>7.68</strong></div></div>
+<p data-i="stats">The average reduction was 1.30 commands per episode. The 95% bootstrap interval for the change in success crossed zero (−3.57 to +14.29 percentage points). These selected films illustrate individual outcomes, not typical performance.</p>
+<div class="actions"><a href="https://github.com/sfliucug-tech/GripDeck/blob/main/docs/study.md" id="report" data-i="read">Read the study ↗</a><a href="https://github.com/sfliucug-tech/GripDeck/tree/main/study/runs" data-i="data">280 traces ↗</a><a href="https://github.com/sfliucug-tech/GripDeck#quick-start" data-i="try">Run locally ↗</a></div>
+</div></section>
+</main><footer class="wrap"><span data-i="credit">The G1 track builds on</span> <a href="https://github.com/ShengqianChen/Skydive-Humanoid">Shengqian Chen · Skydive-Humanoid ↗</a><span>　/　MuJoCo　·　Meta-World　·　Gymnasium-Robotics</span></footer>
+</body></html>

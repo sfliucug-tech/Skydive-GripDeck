@@ -21,3 +21,4 @@ MUJOCO_LOG.TXT
 .operator_token
 /study/runner-*.log
 /study/interrupted/
+!docs/films/*.mp4
